@@ -174,11 +174,35 @@
                 <span class="material-symbols-outlined text-[20px] transition-transform duration-200">expand_more</span>
               </button>
             </div>
-            <div class="scl-mobile-submenu hidden pl-4 pr-2 py-1 flex flex-col gap-0.5" id="mobile-sub-services">
-              <a class="text-[13.5px] ${isDomestic ? "font-bold text-secondary bg-[#ecf5ff]" : "font-medium text-on-surface-variant hover:text-secondary hover:bg-surface-container-low"} px-3 py-2 rounded-lg transition-colors" href="domestic-cleaning.html">• Domestic Cleaning Services</a>
-              <a class="text-[13.5px] ${isProfessional ? "font-bold text-secondary bg-[#ecf5ff]" : "font-medium text-on-surface-variant hover:text-secondary hover:bg-surface-container-low"} px-3 py-2 rounded-lg transition-colors" href="professional-cleaning.html">• Professional Cleaning Services</a>
-              <a class="text-[13.5px] ${isCommercial ? "font-bold text-secondary bg-[#ecf5ff]" : "font-medium text-on-surface-variant hover:text-secondary hover:bg-surface-container-low"} px-3 py-2 rounded-lg transition-colors" href="commercial-cleaning.html">• Commercial Cleaning Services</a>
-              <a class="text-[13.5px] ${isCarpet ? "font-bold text-secondary bg-[#ecf5ff]" : "font-medium text-on-surface-variant hover:text-secondary hover:bg-surface-container-low"} px-3 py-2 rounded-lg transition-colors" href="carpet-upholstery-cleaning.html">• Carpet &amp; Upholstery Cleaning</a>
+            <div class="scl-mobile-submenu hidden mt-1.5 bg-[#f4f9ff] border border-secondary/15 rounded-2xl p-2 flex flex-col gap-1" id="mobile-sub-services">
+              <a class="flex items-center gap-3 px-2.5 py-2 rounded-xl text-[13.5px] transition-colors ${isDomestic ? "bg-white text-secondary font-bold border border-secondary/20 shadow-xs" : "font-semibold text-primary hover:bg-white hover:text-secondary"}" href="domestic-cleaning.html">
+                <span class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${isDomestic ? "bg-secondary text-white" : "bg-secondary/10 text-secondary"}">
+                  <span class="material-symbols-outlined text-[18px]">cottage</span>
+                </span>
+                <span class="flex-1">Domestic Cleaning Services</span>
+                <span class="material-symbols-outlined text-[16px] opacity-50">chevron_right</span>
+              </a>
+              <a class="flex items-center gap-3 px-2.5 py-2 rounded-xl text-[13.5px] transition-colors ${isProfessional ? "bg-white text-secondary font-bold border border-secondary/20 shadow-xs" : "font-semibold text-primary hover:bg-white hover:text-secondary"}" href="professional-cleaning.html">
+                <span class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${isProfessional ? "bg-secondary text-white" : "bg-secondary/10 text-secondary"}">
+                  <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+                </span>
+                <span class="flex-1">Professional Cleaning Services</span>
+                <span class="material-symbols-outlined text-[16px] opacity-50">chevron_right</span>
+              </a>
+              <a class="flex items-center gap-3 px-2.5 py-2 rounded-xl text-[13.5px] transition-colors ${isCommercial ? "bg-white text-secondary font-bold border border-secondary/20 shadow-xs" : "font-semibold text-primary hover:bg-white hover:text-secondary"}" href="commercial-cleaning.html">
+                <span class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${isCommercial ? "bg-secondary text-white" : "bg-secondary/10 text-secondary"}">
+                  <span class="material-symbols-outlined text-[18px]">apartment</span>
+                </span>
+                <span class="flex-1">Commercial Cleaning Services</span>
+                <span class="material-symbols-outlined text-[16px] opacity-50">chevron_right</span>
+              </a>
+              <a class="flex items-center gap-3 px-2.5 py-2 rounded-xl text-[13.5px] transition-colors ${isCarpet ? "bg-white text-secondary font-bold border border-secondary/20 shadow-xs" : "font-semibold text-primary hover:bg-white hover:text-secondary"}" href="carpet-upholstery-cleaning.html">
+                <span class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${isCarpet ? "bg-secondary text-white" : "bg-secondary/10 text-secondary"}">
+                  <span class="material-symbols-outlined text-[18px]">water_drop</span>
+                </span>
+                <span class="flex-1">Carpet &amp; Upholstery Cleaning</span>
+                <span class="material-symbols-outlined text-[16px] opacity-50">chevron_right</span>
+              </a>
             </div>
           </div>
 
@@ -203,10 +227,28 @@
                 <span class="material-symbols-outlined text-[20px] transition-transform duration-200">expand_more</span>
               </button>
             </div>
-            <div class="scl-mobile-submenu hidden pl-4 pr-2 py-1 flex flex-col gap-0.5" id="mobile-sub-about">
-              <a class="text-[13.5px] ${isAbout ? "font-bold text-secondary bg-[#ecf5ff]" : "font-medium text-on-surface-variant hover:text-secondary hover:bg-surface-container-low"} px-3 py-2 rounded-lg transition-colors" href="${aboutHref}">• About Us</a>
-              <a class="text-[13.5px] ${isBlog ? "font-bold text-secondary bg-[#ecf5ff]" : "font-medium text-on-surface-variant hover:text-secondary hover:bg-surface-container-low"} px-3 py-2 rounded-lg transition-colors" href="${blogHref}">• Blog &amp; Cleaning Tips</a>
-              <a class="text-[13.5px] ${isFaq ? "font-bold text-secondary bg-[#ecf5ff]" : "font-medium text-on-surface-variant hover:text-secondary hover:bg-surface-container-low"} px-3 py-2 rounded-lg transition-colors" href="${faqHref}">• FAQ</a>
+            <div class="scl-mobile-submenu hidden mt-1.5 bg-[#f4f9ff] border border-secondary/15 rounded-2xl p-2 flex flex-col gap-1" id="mobile-sub-about">
+              <a class="flex items-center gap-3 px-2.5 py-2 rounded-xl text-[13.5px] transition-colors ${isAbout ? "bg-white text-secondary font-bold border border-secondary/20 shadow-xs" : "font-semibold text-primary hover:bg-white hover:text-secondary"}" href="${aboutHref}">
+                <span class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${isAbout ? "bg-secondary text-white" : "bg-secondary/10 text-secondary"}">
+                  <span class="material-symbols-outlined text-[18px]">groups</span>
+                </span>
+                <span class="flex-1">About Us</span>
+                <span class="material-symbols-outlined text-[16px] opacity-50">chevron_right</span>
+              </a>
+              <a class="flex items-center gap-3 px-2.5 py-2 rounded-xl text-[13.5px] transition-colors ${isBlog ? "bg-white text-secondary font-bold border border-secondary/20 shadow-xs" : "font-semibold text-primary hover:bg-white hover:text-secondary"}" href="${blogHref}">
+                <span class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${isBlog ? "bg-secondary text-white" : "bg-secondary/10 text-secondary"}">
+                  <span class="material-symbols-outlined text-[18px]">auto_stories</span>
+                </span>
+                <span class="flex-1">Blog &amp; Cleaning Tips</span>
+                <span class="material-symbols-outlined text-[16px] opacity-50">chevron_right</span>
+              </a>
+              <a class="flex items-center gap-3 px-2.5 py-2 rounded-xl text-[13.5px] transition-colors ${isFaq ? "bg-white text-secondary font-bold border border-secondary/20 shadow-xs" : "font-semibold text-primary hover:bg-white hover:text-secondary"}" href="${faqHref}">
+                <span class="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${isFaq ? "bg-secondary text-white" : "bg-secondary/10 text-secondary"}">
+                  <span class="material-symbols-outlined text-[18px]">help</span>
+                </span>
+                <span class="flex-1">FAQ</span>
+                <span class="material-symbols-outlined text-[16px] opacity-50">chevron_right</span>
+              </a>
             </div>
           </div>
         </nav>
@@ -394,8 +436,9 @@
     footerSlot.outerHTML = footerHTML;
   }
 
-  // Bind Mobile Submenu Arrow Toggles (click text = navigate, click arrow = toggle submenu)
-  document.querySelectorAll(".scl-mobile-subtoggle").forEach((btn) => {
+  // Bind Mobile Submenu Arrow Toggles (accordion: opening one closes any other open submenu)
+  const mobileSubToggles = Array.from(document.querySelectorAll(".scl-mobile-subtoggle"));
+  mobileSubToggles.forEach((btn) => {
     btn.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
@@ -403,6 +446,18 @@
       const menu = targetId ? document.getElementById(targetId) : null;
       if (!menu) return;
       const isOpen = !menu.classList.contains("hidden");
+
+      // Close all other open submenus first
+      mobileSubToggles.forEach((otherBtn) => {
+        if (otherBtn === btn) return;
+        const otherId = otherBtn.getAttribute("data-mobile-submenu");
+        const otherMenu = otherId ? document.getElementById(otherId) : null;
+        if (otherMenu) otherMenu.classList.add("hidden");
+        otherBtn.setAttribute("aria-expanded", "false");
+        const otherIcon = otherBtn.querySelector(".material-symbols-outlined");
+        if (otherIcon) otherIcon.style.transform = "rotate(0deg)";
+      });
+
       menu.classList.toggle("hidden", isOpen);
       btn.setAttribute("aria-expanded", String(!isOpen));
       const icon = btn.querySelector(".material-symbols-outlined");
