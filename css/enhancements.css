@@ -1110,6 +1110,11 @@ button:hover .scl-icon-shift {
     box-shadow 0.28s ease;
 }
 
+a.scl-about-pill,
+button.scl-about-pill {
+  cursor: pointer;
+}
+
 .scl-about-pill:hover {
   transform: translateY(-4px);
   background-color: #ffffff;
@@ -1247,7 +1252,7 @@ button:hover .scl-icon-shift {
   background-color: #ecf5ff;
   border-color: #295ea8;
   color: #295ea8;
-  box-shadow: 0 6px 14px -4px rgba(41, 94, 168, 0.18);
+  box-shadow: none;
 }
 
 .scl-faq-tab.is-active {
@@ -1262,7 +1267,7 @@ button:hover .scl-icon-shift {
   background-color: #3570c4;
   border-color: #3570c4;
   color: #ffffff;
-  box-shadow: 0 10px 22px -4px rgba(53, 112, 196, 0.48);
+  box-shadow: none;
 }
 
 /* Smooth FAQ Chevron Reset During Closing Animation */
@@ -1365,4 +1370,93 @@ body {
   footer {
     padding-bottom: 5.5rem !important;
   }
+}
+
+/* ==========================================================================
+   Unified Button Hover-Up Shift Transition (Consistent Site-Wide Lift)
+   ========================================================================== */
+:where(
+  a.rounded-full,
+  button.rounded-full,
+  a.rounded-xl,
+  button.rounded-xl,
+  .btn-primary-red,
+  .scl-header-cta
+):not(
+  #scl-modal-close,
+  #faq-search-clear,
+  #reviews-prev,
+  #reviews-next,
+  .scl-review-dot,
+  .scl-menu-toggle,
+  .scl-mobile-sub-toggle,
+  .scl-dock-btn,
+  .scl-about-pill,
+  .map-pin,
+  .scl-nav-link,
+  .scl-nav-dropdown-trigger,
+  .scl-nav-dropdown-item,
+  :disabled
+) {
+  transition:
+    transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.22s ease !important;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  :where(
+    a.rounded-full,
+    button.rounded-full,
+    a.rounded-xl,
+    button.rounded-xl,
+    .btn-primary-red,
+    .scl-header-cta
+  ):not(
+    #scl-modal-close,
+    #faq-search-clear,
+    #reviews-prev,
+    #reviews-next,
+    .scl-review-dot,
+    .scl-menu-toggle,
+    .scl-mobile-sub-toggle,
+    .scl-dock-btn,
+    .scl-about-pill,
+    .map-pin,
+    .scl-nav-link,
+    .scl-nav-dropdown-trigger,
+    .scl-nav-dropdown-item,
+    :disabled
+  ):hover {
+    transform: translateY(-2px) !important;
+    box-shadow: none !important;
+  }
+}
+
+:where(
+  a.rounded-full,
+  button.rounded-full,
+  a.rounded-xl,
+  button.rounded-xl,
+  .btn-primary-red,
+  .scl-header-cta
+):not(
+  #scl-modal-close,
+  #faq-search-clear,
+  #reviews-prev,
+  #reviews-next,
+  .scl-review-dot,
+  .scl-menu-toggle,
+  .scl-mobile-sub-toggle,
+  .scl-dock-btn,
+  .scl-about-pill,
+  .map-pin,
+  .scl-nav-link,
+  .scl-nav-dropdown-trigger,
+  .scl-nav-dropdown-item,
+  :disabled
+):active {
+  transform: translateY(0) !important;
 }

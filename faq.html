@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport" />
   <title>Frequently Asked Questions (FAQ) | Super Cleaners London</title>
-  <meta name="description" content="Answers to common questions about Super Cleaners London — General &amp; Booking, Domestic Cleaning, Professional &amp; Deep Cleaning, Commercial Cleaning, and Carpet &amp; Upholstery Cleaning." />
+  <meta name="description" content="Everything you need to know about Super Cleaners London — 31 official answers covering booking, areas, minimum hours, products, domestic housekeeping, professional deep cleans, commercial cleaning, and carpet &amp; upholstery care." />
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700;1,800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
@@ -98,7 +98,7 @@
       }
     };
   </script>
-  <link href="./css/enhancements.css?v=20261123-1748" rel="stylesheet" />
+  <link href="./css/enhancements.css?v=20261201-2301" rel="stylesheet" />
 </head>
 <body class="bg-surface font-body-md text-on-surface antialiased relative">
 
@@ -126,286 +126,464 @@
       </div>
     </div>
 
-    <!-- FAQ HEADER & CATEGORY TABS -->
+    <!-- FAQ HEADER, SEARCH & CATEGORY TABS -->
     <section class="w-full bg-gradient-to-b from-[#e6f3ff] via-[#eef7ff] to-surface py-12 lg:py-16">
-      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-10">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-8">
 
         <div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-2.5" data-animate="fade-up">
-          <span class="font-label-caps text-[12px] uppercase tracking-[0.16em] text-secondary font-extrabold">Frequently Asked Questions</span>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-secondary-fixed/60 text-secondary text-[11.5px] font-extrabold uppercase tracking-[0.14em] border border-secondary/15">
+            Trusted Since 2006 • Celebrating 20 Years of Experience
+          </span>
           <h1 class="font-headline-lg text-[34px] sm:text-[42px] lg:text-[46px] text-primary font-bold tracking-tight leading-tight">
-            Got Questions? <span class="text-secondary italic">We've Got Answers</span>
+            Frequently Asked <span class="text-secondary italic">Questions</span>
           </h1>
           <div class="w-40 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] mx-auto rounded-full mt-1"></div>
           <p class="font-body-md text-[15.5px] text-on-surface-variant leading-relaxed mt-1">
-            Browse answers by category below — from general booking and pricing to domestic, professional deep cleaning, commercial, and carpet &amp; upholstery care.
+            Everything you need to know about our cleaning services across London. Search by keyword or browse by category below.
           </p>
         </div>
 
+        <!-- Instant FAQ Search Bar -->
+        <div class="max-w-xl w-full mx-auto">
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-secondary text-[21px] absolute left-4 pointer-events-none">search</span>
+            <input
+              aria-label="Search frequently asked questions"
+              class="w-full pl-12 pr-12 py-3.5 rounded-full bg-surface-container-lowest border border-secondary/25 shadow-sm text-[14.5px] text-primary placeholder:text-on-surface-variant/70 focus:outline-none focus:border-secondary focus:ring-2 focus:ring-secondary/15 transition-all"
+              id="faq-search-input"
+              placeholder="Search FAQs (e.g. deposit, oven, pets, video, 48 hours, Fulham...)"
+              type="text"
+            />
+            <button
+              aria-label="Clear search"
+              class="hidden absolute right-3.5 w-7 h-7 rounded-full bg-surface-container text-on-surface-variant hover:bg-secondary hover:text-white items-center justify-center transition-colors cursor-pointer"
+              id="faq-search-clear"
+              type="button"
+            >
+              <span class="material-symbols-outlined text-[16px]">close</span>
+            </button>
+          </div>
+          <p class="text-center text-[12.5px] text-on-surface-variant mt-2 font-medium" id="faq-results-count">Browse all frequently asked questions</p>
+        </div>
+
         <!-- Category Filter Buttons -->
-        <div class="flex flex-wrap items-center justify-center gap-2.5" id="faq-category-tabs" role="tablist">
-          <button class="faq-tab scl-faq-tab is-active" data-faq-filter="all" role="tab" type="button">
+        <div class="w-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5" id="faq-category-tabs" role="tablist">
+          <button class="faq-tab scl-faq-tab is-active w-full justify-center whitespace-nowrap" data-faq-filter="all" role="tab" type="button">
             <span class="material-symbols-outlined text-[18px]">apps</span>
-            <span>All Categories</span>
+            <span>All FAQs</span>
           </button>
-          <button class="faq-tab scl-faq-tab" data-faq-filter="general" role="tab" type="button">
+          <button class="faq-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-faq-filter="booking" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+            <span>Booking &amp; Policies</span>
+          </button>
+          <button class="faq-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-faq-filter="general" role="tab" type="button">
             <span class="material-symbols-outlined text-[18px]">help</span>
-            <span>General &amp; Booking</span>
+            <span>General &amp; Team</span>
           </button>
-          <button class="faq-tab scl-faq-tab" data-faq-filter="domestic" role="tab" type="button">
+          <button class="faq-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-faq-filter="domestic" role="tab" type="button">
             <span class="material-symbols-outlined text-[18px]">cottage</span>
-            <span>Domestic Cleaning</span>
+            <span>Domestic</span>
           </button>
-          <button class="faq-tab scl-faq-tab" data-faq-filter="professional" role="tab" type="button">
+          <button class="faq-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-faq-filter="professional" role="tab" type="button">
             <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
             <span>Professional &amp; Deep</span>
           </button>
-          <button class="faq-tab scl-faq-tab" data-faq-filter="commercial" role="tab" type="button">
+          <button class="faq-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-faq-filter="commercial-carpet" role="tab" type="button">
             <span class="material-symbols-outlined text-[18px]">apartment</span>
-            <span>Commercial Cleaning</span>
-          </button>
-          <button class="faq-tab scl-faq-tab" data-faq-filter="carpet" role="tab" type="button">
-            <span class="material-symbols-outlined text-[18px]">water_drop</span>
-            <span>Carpet &amp; Upholstery</span>
+            <span>Commercial &amp; Carpet</span>
           </button>
         </div>
 
-        <!-- CATEGORISED FAQ GROUPS -->
+        <!-- Empty Search State -->
+        <div class="hidden text-center bg-surface-container-lowest rounded-2xl p-8 border border-secondary/15 shadow-sm max-w-lg mx-auto" id="faq-empty-state">
+          <span class="material-symbols-outlined text-secondary text-[36px]">search_off</span>
+          <h3 class="font-headline-sm text-[18px] text-primary font-bold mt-2">No matching questions found</h3>
+          <p class="text-[14px] text-on-surface-variant mt-1">Try another keyword or message us directly on WhatsApp at <strong>07786 282887</strong>.</p>
+        </div>
+
+        <!-- CATEGORISED FAQ GROUPS (ALL 31 OFFICIAL CLIENT FAQS) -->
         <div class="flex flex-col gap-10" id="faq-groups-container">
 
-          <!-- CATEGORY 1: GENERAL & BOOKING -->
+          <!-- CATEGORY 1: BOOKING, QUOTES & POLICIES (10 FAQs) -->
+          <div class="faq-group flex flex-col gap-4" data-faq-category="booking">
+            <div class="flex items-center gap-3 pb-2 border-b border-secondary/15">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">calendar_month</span>
+              </span>
+              <div>
+                <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Booking, Quotes &amp; Policies</h2>
+                <p class="text-[13px] text-on-surface-variant">How to book, areas covered, deposits, cancellations, invoices &amp; payments</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50" open="">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How can I book a cleaning service?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Booking is easy! Contact us via WhatsApp, telephone, email or our online enquiry form. Send your name, postcode, preferred date and type of cleaning required. Our friendly team will discuss your requirements, availability and provide a personalised quotation.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What areas do you cover?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Our main base is in Fulham. We provide regular domestic cleaning and housekeeping in Chelsea, Parsons Green, Sands End, Imperial Wharf, Chelsea Harbour, Putney, South Kensington, Hammersmith, Wandsworth, Earlsfield, Battersea and surrounding areas. Approximately 80% of our team is based in or around our main service areas. We also cover Bromley, Beckenham, Catford, Grove Park, Forest Hill, Sydenham and Lewisham. Professional cleaning is available across wider London, primarily Zones 1–4, subject to availability.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Do you offer weekend, same-day and last-minute bookings?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Yes, subject to availability. Whether your cleaner is unavailable, you are expecting visitors or need urgent assistance, contact us directly via WhatsApp or telephone. Same-day carpet steam cleaning may also be arranged alongside end of tenancy cleaning.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Can I change or reschedule my regular cleaning day?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  We understand that plans can change. For regular domestic cleaning and housekeeping, we require at least 48 hours’ notice when cancelling, postponing or rescheduling. This allows us to reorganise the cleaner’s working day. Changes are subject to availability. Other services’ cancellation and deposit terms are communicated when booking.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Can I receive an invoice, and what payment methods do you accept?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Yes! Invoices are available upon request. Depending on the service, payment may be made by bank transfer or cash, as agreed in advance.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Do you provide quotes before starting the work?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Absolutely. Please provide your full name, telephone number, email, property address and postcode, number of bedrooms, bathrooms and floors, whether the property is furnished or unfurnished and occupied or vacant, preferred date, service type, available equipment and priorities. A short, slow room-by-room video is particularly helpful for professional cleaning.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Is Super Cleaners London a cleaning company or an agency?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  We are an established cleaning and housekeeping company, not an introductory agency. Since 2006, we have provided personalised services across London. Our cleaners work as part of our managed team, with ongoing support, service coordination and replacement cover subject to availability. All bookings, additional hours and changes must be arranged directly through Super Cleaners London.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Why haven’t I received a response to my enquiry?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  We apologise for delays during busy periods. Incomplete enquiries may take longer to process. For a quicker response, contact us via WhatsApp with your postcode, contact details and cleaning requirements.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Why do some services require a booking deposit, and how do I pay it?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  A deposit secures your preferred date and time, allowing us to reserve the team and organise products, equipment and transport. It protects cleaners’ scheduled working hours and helps minimise last-minute cancellations. Pay by bank transfer to our business account, using your name and property postcode as the reference, and send confirmation. Your booking is secured once payment and availability are confirmed.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Why is advance booking confirmation important?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  End of tenancy, move-in and after builders cleaning are often time-sensitive. We understand the importance of handovers, final inspections and moving schedules. Advance confirmation allows us to allocate the appropriate team, products, equipment and transport.
+                </p>
+              </details>
+            </div>
+          </div>
+
+          <!-- CATEGORY 2: GENERAL, ACCESS & TEAM (8 FAQs) -->
           <div class="faq-group flex flex-col gap-4" data-faq-category="general">
             <div class="flex items-center gap-3 pb-2 border-b border-secondary/15">
               <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-[22px]">help</span>
               </span>
               <div>
-                <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">General &amp; Booking</h2>
-                <p class="text-[13px] text-on-surface-variant">Key access, minimum hours, areas covered &amp; communication</p>
+                <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">General, Access &amp; Team</h2>
+                <p class="text-[13px] text-on-surface-variant">Products &amp; equipment, quality monitoring, keys, pets, vetting &amp; preparation</p>
               </div>
             </div>
 
             <div class="flex flex-col gap-3">
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50" open="">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Do I need to be at home during the cleaning appointment?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  No, many of our clients provide key access or use our secure keyholding arrangement. Our staff are vetted, uniformed, fully insured, and respectful, giving you total peace of mind while you work or enjoy your day.
-                </p>
-              </details>
-
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What is your minimum booking duration and how does pricing work?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Our cleaning services start from a minimum of 3 hours, with clear, transparent hourly or tailored quotes and no hidden fees. Specialist items such as deep oven cleaning are priced separately per item so you only pay for what you need.
-                </p>
-              </details>
-
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Which areas of London do you cover?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  For regular domestic and housekeeping services, our core hub covers Fulham, Parsons Green, Sands End, Imperial Wharf, Chelsea, Putney, Earls Court, Earlsfield, Wandsworth, West Brompton, Clapham, Hammersmith, South Kensington, Battersea and Chiswick. For professional cleaning services (end-of-tenancy, deep, after-builders, move-in/out and carpet steam cleaning), we cover all areas across London.
-                </p>
-              </details>
-
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Are your cleaners trained and insured, and what languages do you speak?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Yes — our dedicated team of Latina women are vetted, trained, uniformed, supervised and covered by comprehensive insurance. We speak English, Spanish and Portuguese, and Myriam (our Founder &amp; CEO) personally handles all customer enquiries.
-                </p>
-              </details>
-            </div>
-          </div>
-
-          <!-- CATEGORY 2: DOMESTIC CLEANING -->
-          <div class="faq-group flex flex-col gap-4" data-faq-category="domestic">
-            <div class="flex items-center justify-between gap-3 pb-2 border-b border-secondary/15">
-              <div class="flex items-center gap-3">
-                <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
-                  <span class="material-symbols-outlined text-[22px]">cottage</span>
-                </span>
-                <div>
-                  <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Domestic Cleaning &amp; Housekeeping</h2>
-                  <p class="text-[13px] text-on-surface-variant">Regular cleaners, housekeeping, ironing &amp; Airbnb turnarounds</p>
-                </div>
-              </div>
-              <a class="hidden sm:inline-flex items-center gap-1 text-[13px] font-semibold text-secondary hover:text-primary transition-colors" href="domestic-cleaning.html">
-                <span>View Service</span>
-                <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-              </a>
-            </div>
-
-            <div class="flex flex-col gap-3">
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Will I have the same regular cleaner each visit?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Yes, we aim to provide continuity with the same regular cleaner wherever possible. If your regular cleaner is ever unavailable due to holiday or illness, we can arrange trained cover so your home stays spotless.
-                </p>
-              </details>
-
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How do you monitor quality for regular domestic cleaning?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  We set up a dedicated WhatsApp group connecting you, your cleaner and a supervisor so communication, coordination, special requests and feedback are quick and effortless.
-                </p>
-              </details>
-
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Do you offer ironing, laundry, housekeeping and Airbnb cleaning?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Yes! Our housekeeping service includes laundry, ironing, folding and wardrobe organisation. We also provide Airbnb turnover cleaning between guest stays with advance booking (primarily in Fulham, Chelsea and nearby areas).
-                </p>
-              </details>
-            </div>
-          </div>
-
-          <!-- CATEGORY 3: PROFESSIONAL & DEEP CLEANING -->
-          <div class="faq-group flex flex-col gap-4" data-faq-category="professional">
-            <div class="flex items-center justify-between gap-3 pb-2 border-b border-secondary/15">
-              <div class="flex items-center gap-3">
-                <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
-                  <span class="material-symbols-outlined text-[22px]">auto_awesome</span>
-                </span>
-                <div>
-                  <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Professional &amp; Deep Cleaning</h2>
-                  <p class="text-[13px] text-on-surface-variant">One-off, deep, end-of-tenancy, after-builders &amp; move-in/out cleans</p>
-                </div>
-              </div>
-              <a class="hidden sm:inline-flex items-center gap-1 text-[13px] font-semibold text-secondary hover:text-primary transition-colors" href="professional-cleaning.html">
-                <span>View Service</span>
-                <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-              </a>
-            </div>
-
-            <div class="flex flex-col gap-3">
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What is the difference between Domestic Cleaning and Deep Cleaning?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Regular domestic cleaning maintains your home week-to-week (surfaces, bathrooms, kitchens, floors and tidying). Deep cleaning is an intensive, top-to-bottom service targeting limescale, mould, built-up grease, skirting boards, grout lines and hard-to-reach areas.
-                </p>
-              </details>
-
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
-                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Does End-of-Tenancy Cleaning meet landlord and letting agent standards?</span>
-                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
-                </summary>
-                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Yes — our end-of-tenancy cleaning is designed to meet strict landlord and letting agent inventory standards, helping you hand over the property in excellent condition. We can also include same-day carpet steam cleaning alongside your end-of-tenancy clean.
-                </p>
-              </details>
-
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
                 <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
                   <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Do you provide cleaning products, tools and equipment?</span>
                   <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
                 </summary>
                 <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Yes! For professional cleans (deep, end-of-tenancy, after-builders, move-in/out and one-off visits), we can supply all cleaning products, tools and professional equipment, or you are welcome to supply your own if you prefer specific products.
+                  For regular domestic cleaning and housekeeping, clients normally provide products, hand tools, a vacuum cleaner, mop and bucket. For one-off and professional services, we can supply professional products and hand tools at an adjusted rate. Larger equipment, including a suitable stepladder, can be provided by the client or arranged in advance. All requirements are confirmed before booking.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How do you monitor the quality of your cleaning services?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  We believe communication is essential. Where appropriate, we create a dedicated WhatsApp group with the client, cleaner and management or supervisor, primarily for the day of service or the day before. This helps coordinate arrival times, access, priorities, instructions, products needing replenishment and feedback. Personal phone use is not permitted during cleaning hours. Urgent matters, additional hours and booking changes should go directly to management. Our team provides ongoing support and quality checks where appropriate.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Can my cleaner attend while I am at work?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Absolutely! Many clients prefer cleaning while they are away. Access can be agreed in advance through key-holding arrangements, a concierge, building reception or secure key lockbox.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What types of cleaning services do you offer?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Domestic Cleaning &amp; Housekeeping: regular domestic cleaning, housekeeping and Airbnb cleaning. Professional Cleaning: one-off, deep, end of tenancy, move-in, move-out and after builders cleaning. Commercial Cleaning: office and workplace cleaning. Specialist services: carpet and upholstery cleaning. We will recommend the most suitable service for your needs.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What happens if I am unhappy with my cleaning service?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Your satisfaction matters to us. Please let us know through your communication channel or contact management directly. We will look into your concerns and work with you to find a suitable solution, which may include a follow-up inspection or arranging improvements where appropriate. We value constructive feedback.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What if I have pets?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  We love pets! Please inform us of any pets, allergies or special access instructions. Where necessary, pets should be safely secured so our cleaners can work comfortably and safely.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Are your cleaners experienced, trained and vetted?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Our cleaners are carefully selected based on experience, reliability, honesty and professionalism. We carry out relevant documentation and reference checks and provide guidance, training and ongoing management support.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How should I prepare my property before the cleaning team arrives?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Please ensure access, electricity, running hot water and adequate lighting. During colder months, ensure suitable heating. If providing a cordless vacuum cleaner, fully charge it before arrival. Communicate special access arrangements, delicate surfaces and additional requirements in advance.
                 </p>
               </details>
             </div>
           </div>
 
-          <!-- CATEGORY 4: COMMERCIAL CLEANING -->
-          <div class="faq-group flex flex-col gap-4" data-faq-category="commercial">
-            <div class="flex items-center justify-between gap-3 pb-2 border-b border-secondary/15">
-              <div class="flex items-center gap-3">
-                <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
-                  <span class="material-symbols-outlined text-[22px]">apartment</span>
-                </span>
-                <div>
-                  <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Commercial Cleaning</h2>
-                  <p class="text-[13px] text-on-surface-variant">Offices, clinics, salons, retail &amp; flexible business hours</p>
-                </div>
+          <!-- CATEGORY 3: DOMESTIC & HOUSEKEEPING (6 FAQs) -->
+          <div class="faq-group flex flex-col gap-4" data-faq-category="domestic">
+            <div class="flex items-center gap-3 pb-2 border-b border-secondary/15">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">cottage</span>
+              </span>
+              <div>
+                <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Domestic Cleaning &amp; Housekeeping</h2>
+                <p class="text-[13px] text-on-surface-variant">Minimum hours, same cleaner continuity, housekeeping &amp; extra tasks</p>
               </div>
-              <a class="hidden sm:inline-flex items-center gap-1 text-[13px] font-semibold text-secondary hover:text-primary transition-colors" href="commercial-cleaning.html">
-                <span>View Service</span>
-                <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-              </a>
             </div>
 
             <div class="flex flex-col gap-3">
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
                 <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Can you clean our office early in the morning or after working hours?</span>
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What is the minimum booking time, and how many hours do I need?</span>
                   <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
                 </summary>
                 <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Yes — we arrange daily, weekly, fortnightly or monthly commercial cleaning schedules around your business hours, including early mornings, evenings or weekends so there is zero disruption to your team.
+                  Regular domestic cleaning generally starts from three hours per visit, taking into account travel time and expenses. As a guide, 1–2 bedrooms and one bathroom may require three hours; 2–3 bedrooms and two bathrooms around four hours; 3–4 bedrooms and three bathrooms around five to six hours; larger homes generally six hours or more. Layout, condition, floors and priorities affect the time needed. We can review hours after the initial visits. One-off and professional cleaning minimums may differ.
                 </p>
               </details>
 
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
                 <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How do you maintain high standards for commercial premises?</span>
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Will I have the same cleaner for every regular visit?</span>
                   <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
                 </summary>
                 <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  We assign the same reliable, vetted cleaner wherever possible, carry out regular monitoring and random quality spot checks, and use effective sanitising techniques with selected professional tools.
+                  We offer daily, several times a week, weekly and fortnightly visits, subject to availability. We aim to provide the same dedicated cleaner so they become familiar with your home and preferences. If your usual cleaner is unwell or on holiday, we will do our best to arrange suitable cover.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Can I request additional tasks during my cleaning visit?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Of course! Please discuss additional tasks with management in advance so we can allocate sufficient time and suitable products. Laundry, ironing, changing bed linen, accessible internal windows, ovens and fridges can be arranged depending on the service and time available.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What is the difference between a domestic cleaner and a housekeeper?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  A domestic cleaner maintains bathrooms, kitchens, bedrooms and living areas, including dusting, vacuuming and mopping. Housekeeping also includes laundry, hanging clothes to dry, ironing, folding, changing bed linen, tidying, organising wardrobes and other agreed household tasks. Housekeeping may require longer or more frequent visits.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Do I need an initial one-off or deep clean before starting regular cleaning?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Not necessarily. If your property requires more detailed attention, we may recommend an initial one-off or deep clean so future visits can focus on maintaining cleanliness rather than catching up with accumulated work.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What is the difference between regular, one-off and deep cleaning?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Regular cleaning maintains your home through scheduled visits. One-off cleaning provides occasional assistance without a regular commitment. Deep cleaning involves more intensive, detailed work beyond routine cleaning. Time and scope depend on the property’s size, condition and priorities.
                 </p>
               </details>
             </div>
           </div>
 
-          <!-- CATEGORY 5: CARPET & UPHOLSTERY -->
-          <div class="faq-group flex flex-col gap-4" data-faq-category="carpet">
-            <div class="flex items-center justify-between gap-3 pb-2 border-b border-secondary/15">
-              <div class="flex items-center gap-3">
-                <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
-                  <span class="material-symbols-outlined text-[22px]">water_drop</span>
-                </span>
-                <div>
-                  <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Carpet &amp; Upholstery Cleaning</h2>
-                  <p class="text-[13px] text-on-surface-variant">Steam extraction, stain removal, drying times &amp; same-day add-ons</p>
-                </div>
+          <!-- CATEGORY 4: PROFESSIONAL & DEEP CLEANING (4 FAQs) -->
+          <div class="faq-group flex flex-col gap-4" data-faq-category="professional">
+            <div class="flex items-center gap-3 pb-2 border-b border-secondary/15">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">auto_awesome</span>
+              </span>
+              <div>
+                <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Professional &amp; Deep Cleaning</h2>
+                <p class="text-[13px] text-on-surface-variant">Video assessments, hourly pricing, end of tenancy &amp; after builders cleaning</p>
               </div>
-              <a class="hidden sm:inline-flex items-center gap-1 text-[13px] font-semibold text-secondary hover:text-primary transition-colors" href="carpet-upholstery-cleaning.html">
-                <span>View Service</span>
-                <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-              </a>
             </div>
 
             <div class="flex flex-col gap-3">
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
                 <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Can I book Carpet Steam Cleaning on the same day as an End-of-Tenancy or Commercial clean?</span>
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Why do you request a video before professional cleaning?</span>
                   <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
                 </summary>
                 <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  Yes! Same-day carpet and upholstery steam cleaning is available alongside our end-of-tenancy cleans and as an add-on for commercial contracts, saving you time and coordinating everything in one visit.
+                  A slow room-by-room video helps us assess layout, condition and surfaces, estimate hours, allocate cleaners and select appropriate products and equipment. We consider natural wood, vinyl, marble, stone, kitchen cabinets, bathroom fittings, blinds, delicate surfaces and hard-to-reach areas. This helps protect your property and plan efficiently. Please avoid including personal or confidential information.
                 </p>
               </details>
 
-              <details class="group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
                 <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
-                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How long do carpets and sofas take to dry after steam cleaning?</span>
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How much does professional cleaning cost, and do you charge by the hour or per task?</span>
                   <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
                 </summary>
                 <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
-                  With our professional hot-water extraction equipment, carpets and upholstery typically dry within 2 to 6 hours depending on fabric thickness and room ventilation.
+                  Quotations depend on size, condition, scope, products and equipment. Most services are charged by the hour rather than per item. Oven, fridge, extractor fan and accessible internal window cleaning can be included within agreed hours, provided sufficient time and suitable products are available. Providing larger equipment may reduce transport costs. Carpet and upholstery cleaning is quoted separately, rather than by the hour.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Does end of tenancy cleaning meet landlords’ and letting agents’ requirements?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Our service is designed to prepare your property for handover, taking into account landlords’ and letting agents’ cleaning requirements. We aim for a thorough top-to-bottom clean based on the agreed scope. Carpet and upholstery cleaning can also be arranged for your final inspection.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Do you provide after builders and post-renovation cleaning?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Yes. We clean properties following building, renovation, refurbishment or decorating work. We assess the condition, dust, residue and surfaces before recommending suitable products, equipment and hours.
+                </p>
+              </details>
+            </div>
+          </div>
+
+          <!-- CATEGORY 5: COMMERCIAL & CARPET CLEANING (3 FAQs) -->
+          <div class="faq-group flex flex-col gap-4" data-faq-category="commercial-carpet">
+            <div class="flex items-center gap-3 pb-2 border-b border-secondary/15">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]">apartment</span>
+              </span>
+              <div>
+                <h2 class="font-headline-md text-[24px] text-primary font-bold leading-tight">Commercial &amp; Carpet Cleaning</h2>
+                <p class="text-[13px] text-on-surface-variant">Office &amp; workplace schedules, quality consistency &amp; combined steam cleans</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">What commercial cleaning services do you provide, and can you accommodate flexible hours?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  We provide tailored office and workplace cleaning, including reception areas, meeting rooms, workspaces, communal areas, kitchens and washrooms. Daily, weekly and personalised schedules, including early morning and evening visits, help minimise disruption. Professional carpet and upholstery cleaning can also be incorporated into your programme.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">How do you maintain commercial cleaning quality and consistency?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Our domestic cleaning and housekeeping experience brings attention to detail to commercial environments, including frequently touched surfaces, marks on desks and walls, waste and recycling bins, external office equipment surfaces and overlooked areas. We aim to provide dedicated cleaners, management support, ongoing communication, quality checks and replacement cover subject to availability. For a quotation, contact us with your business location, property size, schedule and requirements.
+                </p>
+              </details>
+
+              <details class="faq-item group bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/35 transition-all hover:border-secondary/50">
+                <summary class="flex items-center justify-between cursor-pointer list-none gap-4">
+                  <span class="font-headline-sm text-[17px] text-primary font-bold group-hover:text-secondary transition-colors">Can I combine carpet and upholstery cleaning with other cleaning services?</span>
+                  <span class="material-symbols-outlined text-secondary transition-transform duration-300 group-open:rotate-180 shrink-0">expand_more</span>
+                </summary>
+                <p class="font-body-md text-[15px] text-on-surface-variant mt-3.5 pt-3.5 border-t border-outline-variant/25 leading-relaxed">
+                  Absolutely! With advance booking, we can coordinate professional carpet steam cleaning and upholstery cleaning alongside end of tenancy, deep, move-in or other suitable services on the same day, subject to availability. This saves time and gives you the convenience of one trusted company. Please visit our <a class="text-secondary font-semibold hover:underline" href="carpet-upholstery-cleaning.html">Carpet &amp; Upholstery Cleaning</a> page for further information.
                 </p>
               </details>
             </div>
@@ -424,8 +602,8 @@
               <span class="material-symbols-outlined text-[30px]">help</span>
             </div>
             <div class="min-w-0">
-              <h2 class="font-headline-md text-[24px] sm:text-[28px] text-on-primary font-bold leading-tight">Still Have a Question?</h2>
-              <p class="font-body-sm text-body-sm text-surface-container-highest/85 mt-0.5">Message Myriam on WhatsApp or call us directly for quick answers.</p>
+              <h2 class="font-headline-md text-[24px] sm:text-[28px] text-on-primary font-bold leading-tight">Still Have Questions?</h2>
+              <p class="font-body-sm text-body-sm text-surface-container-highest/85 mt-0.5">A Team You Can Trust. Quality You Can See. Get in touch with our friendly team today.</p>
             </div>
           </div>
 
@@ -464,7 +642,7 @@
           <span class="material-symbols-outlined text-secondary-fixed text-[24px]">verified</span>
           <div>
             <h3 class="font-headline-sm text-lg font-bold" id="scl-modal-title">Book with Super Cleaners London</h3>
-            <p class="text-xs text-surface-container-highest/80">Fast, Transparent Quotes Since 2006</p>
+            <p class="text-xs text-surface-container-highest/80">Trusted Since 2006 • Celebrating 20 Years of Experience</p>
           </div>
         </div>
         <button aria-label="Close modal" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors" id="scl-modal-close" type="button">
@@ -473,7 +651,7 @@
       </div>
       <div class="p-6 flex flex-col gap-5">
         <p class="text-sm text-on-surface-variant leading-relaxed">
-          Have a specific question or ready to book? Reach Myriam and our team directly by phone, WhatsApp or email.
+          Have a specific question or ready to book? Reach our friendly team directly by phone, WhatsApp or email.
         </p>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
           <a class="inline-flex items-center justify-center gap-1.5 py-3 px-3 rounded-xl bg-secondary text-on-secondary font-label-md hover:bg-primary-container transition-colors shadow-sm whitespace-nowrap" href="tel:02036649304">
@@ -493,23 +671,81 @@
     </div>
   </div>
 
-  <!-- FAQ Category Filter Script -->
+  <!-- FAQ Category Filter & Instant Search Script -->
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       const tabs = document.querySelectorAll(".faq-tab");
       const groups = document.querySelectorAll(".faq-group");
+      const searchInput = document.getElementById("faq-search-input");
+      const clearBtn = document.getElementById("faq-search-clear");
+      const countEl = document.getElementById("faq-results-count");
+      const emptyEl = document.getElementById("faq-empty-state");
+
+      let activeFilter = "all";
+
+      function applyFilters() {
+        const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
+        if (clearBtn) {
+          clearBtn.classList.toggle("hidden", !query);
+          clearBtn.classList.toggle("inline-flex", !!query);
+        }
+
+        let visibleCount = 0;
+
+        groups.forEach((group) => {
+          const cat = group.getAttribute("data-faq-category");
+          const catMatch = activeFilter === "all" || cat === activeFilter;
+          if (!catMatch) {
+            group.style.display = "none";
+            return;
+          }
+
+          let groupVisible = 0;
+          group.querySelectorAll(".faq-item").forEach((item) => {
+            const text = item.textContent.toLowerCase();
+            const match = !query || text.includes(query);
+            item.style.display = match ? "" : "none";
+            if (match) {
+              groupVisible += 1;
+              visibleCount += 1;
+            }
+          });
+
+          group.style.display = groupVisible > 0 ? "flex" : "none";
+        });
+
+        if (emptyEl) {
+          emptyEl.classList.toggle("hidden", visibleCount > 0);
+        }
+        if (countEl) {
+          if (query) {
+            countEl.textContent = `Showing ${visibleCount} matching ${visibleCount === 1 ? "question" : "questions"}`;
+          } else if (activeFilter === "all") {
+            countEl.textContent = "Browse all frequently asked questions";
+          } else {
+            countEl.textContent = `Showing ${visibleCount} questions in this category`;
+          }
+        }
+      }
+
       tabs.forEach((tab) => {
         tab.addEventListener("click", () => {
-          const filter = tab.getAttribute("data-faq-filter");
-          tabs.forEach((t) => {
-            t.classList.toggle("is-active", t === tab);
-          });
-          groups.forEach((group) => {
-            const cat = group.getAttribute("data-faq-category");
-            group.style.display = filter === "all" || cat === filter ? "flex" : "none";
-          });
+          activeFilter = tab.getAttribute("data-faq-filter");
+          tabs.forEach((t) => t.classList.toggle("is-active", t === tab));
+          applyFilters();
         });
       });
+
+      if (searchInput) {
+        searchInput.addEventListener("input", applyFilters);
+      }
+      if (clearBtn) {
+        clearBtn.addEventListener("click", () => {
+          searchInput.value = "";
+          searchInput.focus();
+          applyFilters();
+        });
+      }
     });
   </script>
   <script src="./js/global-layout.js?v=20261123-1748"></script>

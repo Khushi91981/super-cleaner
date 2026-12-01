@@ -97,7 +97,7 @@
       }
     };
   </script>
-  <link href="./css/enhancements.css?v=20261123-1748" rel="stylesheet" />
+  <link href="./css/enhancements.css?v=20261201-2301" rel="stylesheet" />
 </head>
 <body class="bg-surface font-body-md text-on-surface antialiased relative">
 
@@ -326,11 +326,17 @@
           ${sectionsHtml}
 
           <!-- Editorial Founder Tip Callout -->
-          <div class="relative bg-gradient-to-br from-[#eaf3ff] to-[#f4f9ff] border border-secondary/20 rounded-2xl p-6 flex flex-col sm:flex-row items-start gap-4">
-            <img alt="${post.author}" class="w-14 h-14 rounded-2xl object-cover object-top border-2 border-white shadow-sm shrink-0" src="images/founder-img.png?v=20261123-1748" />
-            <div class="flex flex-col gap-1">
-              <span class="font-label-caps text-[11px] uppercase tracking-widest text-secondary font-extrabold">Founder's Advice</span>
-              <p class="font-headline-md text-[18px] italic font-semibold text-primary leading-relaxed">${post.tip}</p>
+          <div class="relative bg-[#f4f9ff] border border-secondary/15 border-l-4 border-l-secondary rounded-2xl p-6 sm:p-7 shadow-xs flex flex-col sm:flex-row items-start sm:items-center gap-5">
+            <div class="shrink-0">
+              <img alt="${post.author}" class="w-20 h-20 sm:w-24 sm:h-24 rounded-full object-cover object-top ring-4 ring-white shadow-md" src="images/founder-img.png?v=20261123-1748" />
+            </div>
+            <div class="flex flex-col gap-2 min-w-0">
+              <span class="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.14em] text-secondary font-extrabold w-fit">
+                <span class="material-symbols-outlined text-[15px]">tips_and_updates</span>
+                <span>Founder's Advice</span>
+              </span>
+              <p class="font-body-md text-[15.5px] sm:text-[16px] text-primary leading-relaxed font-medium">${post.tip}</p>
+              <p class="text-[12.5px] text-on-surface-variant font-semibold pt-0.5">— ${post.author}, <span class="text-secondary">Founder &amp; CEO</span></p>
             </div>
           </div>
 
@@ -425,19 +431,33 @@
         });
       }
 
-      // 4. Related Articles Grid
+      // 4. Related Articles Grid (matches blog.html listing card layout, fully clickable)
       const related = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
       document.getElementById("related-blog-grid").innerHTML = related
         .map(
           (r) => `
-        <a class="scl-about-pill bg-surface-container-lowest rounded-2xl overflow-hidden border border-secondary/15 shadow-sm flex flex-col" href="blog-detail.html?post=${r.slug}">
-          <div class="aspect-[16/10] overflow-hidden bg-surface-container">
-            <img alt="${r.title}" class="w-full h-full object-cover" src="${r.image}" />
+        <a class="group bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-secondary/15 flex flex-col transition-all duration-300 hover:-translate-y-1 cursor-pointer" href="blog-detail.html?post=${r.slug}">
+          <div class="relative aspect-[16/10] overflow-hidden bg-surface-container">
+            <img alt="${r.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="${r.image}" />
+            <span class="absolute top-3 left-3 bg-surface-container-lowest/95 backdrop-blur-sm text-secondary text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-xs">${r.categoryLabel}</span>
           </div>
-          <div class="p-5 flex flex-col gap-2">
-            <span class="text-[11px] font-extrabold uppercase tracking-wider text-secondary">${r.categoryLabel}</span>
-            <h3 class="font-headline-md text-[19px] text-primary font-bold leading-snug">${r.title}</h3>
-            <span class="text-[13px] font-bold text-secondary inline-flex items-center gap-1 pt-1">Read Article <span class="material-symbols-outlined text-[15px]">arrow_forward</span></span>
+          <div class="p-6 flex flex-col justify-between flex-1 gap-4">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center gap-3 text-[12px] text-on-surface-variant font-medium">
+                <span>${r.date}</span>
+                <span>•</span>
+                <span>${r.readTime}</span>
+              </div>
+              <h3 class="font-headline-md text-[22px] text-primary font-bold leading-snug group-hover:text-secondary transition-colors">${r.title}</h3>
+              <p class="font-body-sm text-[14px] text-on-surface-variant leading-relaxed">${r.excerpt}</p>
+            </div>
+            <div class="pt-3 border-t border-outline-variant/20 flex items-center justify-between">
+              <span class="text-[12.5px] font-semibold text-primary">By ${r.author}</span>
+              <span class="inline-flex items-center gap-1 text-secondary font-bold text-[13.5px] group-hover:gap-2 transition-all">
+                <span>Read Article</span>
+                <span class="material-symbols-outlined text-[17px]">arrow_forward</span>
+              </span>
+            </div>
           </div>
         </a>`
         )
