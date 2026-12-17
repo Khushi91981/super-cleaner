@@ -131,11 +131,11 @@
     <!-- HERO / MAIN COMMERCIAL CLEANING SHOWCASE -->
     <section class="w-full bg-gradient-to-b from-[#e6f3ff] via-[#eef7ff] to-[#e4f1fe] py-10 lg:py-14 relative overflow-hidden">
       <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-          <!-- Left Column: Intro & Photo -->
-          <div class="lg:col-span-6 flex flex-col gap-5" data-animate="fade-left">
-            <div class="flex flex-col gap-2.5">
+          <!-- Left Column: Intro, Coverage & Primary CTA -->
+          <div class="lg:col-span-6 flex flex-col gap-4" data-animate="fade-left">
+            <div class="flex flex-col gap-2">
               <span class="font-label-caps text-[12px] uppercase tracking-[0.16em] text-secondary font-extrabold">
                 Our Services
               </span>
@@ -143,14 +143,43 @@
                 Commercial <span class="text-secondary italic">Cleaning Services</span>
               </h1>
               <div class="w-40 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1"></div>
-              <p class="font-body-md text-[15px] sm:text-[16px] text-on-surface-variant leading-relaxed mt-2">
-                Reliable, professional cleaning for offices, workplaces and business premises. Our vetted, trained and regularly monitored cleaners help keep your working environment clean, welcoming and presentable, so you can focus on running your business.
+              <p class="font-body-md text-[16px] text-primary font-semibold leading-relaxed mt-1.5">
+                Experienced Cleaning Specialists Since 2006 — 20 Years of Experience
+              </p>
+              <p class="font-body-md text-[14.5px] sm:text-[15px] text-on-surface-variant leading-relaxed">
+                Super Cleaners London provides tailored commercial cleaning across London, supporting everything from offices and corporate spaces to schools, nurseries, clinics, gyms, studios, restaurants and coffee shops. With established offices in Fulham and Bromley, our teams cover businesses throughout the capital, with a strong presence in South West and South East London.
               </p>
             </div>
 
-            <!-- Service Feature Image (Existing image preserved until updated photo is provided) -->
+            <!-- Coverage Pill -->
+            <div class="inline-flex items-center gap-2 bg-surface-container-lowest/90 border border-secondary/20 px-4 py-2 rounded-full shadow-xs w-fit">
+              <span class="material-symbols-outlined text-secondary text-[19px]">location_on</span>
+              <span class="font-body-sm text-[13.5px] text-primary font-bold">
+                Offices in <span class="text-secondary italic">Fulham &amp; Bromley</span> • Covering South West, South East &amp; Greater London
+              </span>
+            </div>
+
+            <!-- Primary CTA & Experience -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a
+                class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#18458a] to-secondary hover:from-[#12366e] hover:to-[#1f4d91] text-white px-7 py-3.5 rounded-full font-label-md text-[15px] font-bold shadow-md transition-all cursor-pointer"
+                data-open-showcase-modal
+                href="#contact"
+              >
+                <span>Get a Free Quote</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <div class="inline-flex items-center gap-2 text-primary">
+                <span class="material-symbols-outlined text-secondary text-[26px]">workspace_premium</span>
+                <span class="font-headline-md text-[18px] italic font-bold text-primary">20+ Years of Experience</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Service Photo & 4 Compact Trust Badges -->
+          <div class="lg:col-span-6 flex flex-col gap-4" data-animate="fade-right">
             <div class="relative rounded-2xl overflow-hidden bg-surface-container-lowest p-2.5 shadow-lg border border-secondary/15">
-              <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-surface-container">
+              <div class="relative rounded-xl overflow-hidden aspect-[16/10] bg-surface-container">
                 <img
                   alt="Super Cleaners London Commercial Cleaning Services for offices and workplaces"
                   class="w-full h-full object-cover scl-img-zoom"
@@ -158,134 +187,644 @@
                 />
               </div>
             </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">groups</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Vetted &amp; Monitored</span>
+              </div>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">calendar_month</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Flexible Schedules</span>
+              </div>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">verified_user</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Periodic Spot Checks</span>
+              </div>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">cleaning_services</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Products &amp; Tools</span>
+              </div>
+            </div>
           </div>
 
-          <!-- Right Column: 7 Commercial Services Breakdown Card + CTA -->
-          <div class="lg:col-span-6 flex flex-col gap-5" data-animate="fade-right">
-            <div class="bg-surface-container-lowest rounded-3xl p-5 sm:p-6 lg:p-7 shadow-lg border border-secondary/15 flex flex-col gap-4">
+        </div>
+      </div>
+    </section>
 
-              <div class="flex flex-col divide-y divide-outline-variant/25">
+    <!-- COMMERCIAL HIGHLIGHTS & LONDON COVERAGE (CLEAN 3-CARD STRIP) -->
+    <section class="w-full bg-surface-container-low py-8 lg:py-10 border-t border-outline-variant/25" id="commercial-overview">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[21px]">schedule</span>
+          </span>
+          <div>
+            <h2 class="font-headline-sm text-[16px] text-primary font-bold">Commercial Cleaning That Works Around Your Business</h2>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">
+              We understand that every workplace operates differently. Arrange cleaning at a time that suits your business, including early mornings or after working hours. Choose regular visits weekly, fortnightly or monthly, with optional deep cleaning and specialist carpet and upholstery cleaning when needed.
+            </p>
+          </div>
+        </div>
+        <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[21px]">checklist</span>
+          </span>
+          <div>
+            <h2 class="font-headline-sm text-[16px] text-primary font-bold">Tailored Around Your Premises</h2>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">
+              From reception areas, desks and kitchens to staff rooms, washrooms, floors and shared spaces, we build the cleaning checklist around your premises — including dusting, removing cobwebs, wiping surfaces, tackling dirt, grime and limescale, and cleaning the areas your staff and customers use most.
+            </p>
+          </div>
+        </div>
+        <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[21px]">location_on</span>
+          </span>
+          <div>
+            <h2 class="font-headline-sm text-[16px] text-primary font-bold">Commercial Cleaning Across London</h2>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">
+              Strong presence across South West London (Fulham, Chelsea, Imperial Wharf, Sands End, Parsons Green, Hammersmith, Putney, West Brompton, South Kensington, Kensington, Notting Hill, Battersea, Wandsworth Town and Clapham Junction) and South East London (Bromley, Forest Hill, Catford, Lewisham, Grove Park and Beckenham). Wherever your premises are based in London, speak to us.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-                <!-- 1. Office & Workplace Cleaning -->
-                <div class="flex items-start gap-4 py-3 first:pt-0 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">apartment</span>
+    <!-- INDUSTRIES WE SERVE (CLEAN 8-INDUSTRY SELECTOR + ACTIVE CHECKLIST) -->
+    <section class="w-full bg-surface py-12 lg:py-14 border-t border-outline-variant/25" id="services">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4" data-animate="fade-up">
+          <div class="max-w-2xl">
+            <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">Industries We Serve</span>
+            <h2 class="font-headline-lg text-[28px] sm:text-[34px] text-primary font-bold tracking-tight mt-0.5">Commercial Cleaning for Every Type of Premises</h2>
+            <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+            <p class="font-body-sm text-[14.5px] text-on-surface-variant leading-relaxed mt-2">
+              Select your premises type below to view our tailored cleaning checklist:
+            </p>
+          </div>
+          <p class="font-headline-md text-[18px] italic font-semibold text-secondary shrink-0">
+            A team you can trust, quality you can see.
+          </p>
+        </div>
+
+        <!-- 8 Industry Selector Buttons (4x2 Grid) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5" id="comm-industry-tabs" role="tablist">
+          <button aria-selected="true" class="comm-ind-tab scl-faq-tab is-active w-full justify-start text-left" data-ind-tab="offices" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">apartment</span>
+            <span class="truncate">Offices &amp; Corporate</span>
+          </button>
+          <button aria-selected="false" class="comm-ind-tab scl-faq-tab w-full justify-start text-left" data-ind-tab="beauty" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">spa</span>
+            <span class="truncate">Beauty Salons &amp; Clinics</span>
+          </button>
+          <button aria-selected="false" class="comm-ind-tab scl-faq-tab w-full justify-start text-left" data-ind-tab="schools" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">school</span>
+            <span class="truncate">Schools &amp; Nurseries</span>
+          </button>
+          <button aria-selected="false" class="comm-ind-tab scl-faq-tab w-full justify-start text-left" data-ind-tab="dental" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">medical_services</span>
+            <span class="truncate">Dental &amp; Healthcare</span>
+          </button>
+          <button aria-selected="false" class="comm-ind-tab scl-faq-tab w-full justify-start text-left" data-ind-tab="gyms" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">fitness_center</span>
+            <span class="truncate">Gyms &amp; Wellness Studios</span>
+          </button>
+          <button aria-selected="false" class="comm-ind-tab scl-faq-tab w-full justify-start text-left" data-ind-tab="restaurants" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">restaurant</span>
+            <span class="truncate">Restaurants &amp; Coffee Shops</span>
+          </button>
+          <button aria-selected="false" class="comm-ind-tab scl-faq-tab w-full justify-start text-left" data-ind-tab="serviced" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">bed</span>
+            <span class="truncate">Serviced Apartments &amp; Airbnb</span>
+          </button>
+          <button aria-selected="false" class="comm-ind-tab scl-faq-tab w-full justify-start text-left" data-ind-tab="other" role="tab" type="button">
+            <span class="material-symbols-outlined text-[18px] shrink-0">storefront</span>
+            <span class="truncate">Other Commercial Premises</span>
+          </button>
+        </div>
+
+        <!-- Active Industry Checklist Panel -->
+        <div class="bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-sm p-6">
+          <!-- Offices -->
+          <div class="comm-ind-panel flex flex-col gap-4" data-ind-panel="offices" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">apartment</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Offices &amp; Corporate Businesses</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Reception and meeting rooms</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Desks, workstations and shared surfaces</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Kitchen counters, tables and appliances</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Coffee machine; tea and coffee marks</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Dishwasher loading/unloading; dishes put away</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Staff rooms and break areas</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Toilets, sinks and taps</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Vacuuming and mopping</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Bins and cobweb removal</span></li>
+            </ul>
+          </div>
+
+          <!-- Beauty Salons -->
+          <div class="comm-ind-panel hidden flex flex-col gap-4" data-ind-panel="beauty" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">spa</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Beauty Salons &amp; Aesthetic Clinics</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Reception and waiting areas</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Treatment rooms and agreed surfaces</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>High-touch surface sanitising and disinfection</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Mirrors, shelves and furniture</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Staff kitchen and coffee machine</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Tea and coffee marks</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Dishwasher loading/unloading, if requested</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Vacuuming and mopping</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Toilets, sinks and taps</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Bins and cobweb removal</span></li>
+            </ul>
+          </div>
+
+          <!-- Schools -->
+          <div class="comm-ind-panel hidden flex flex-col gap-4" data-ind-panel="schools" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">school</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Schools &amp; Nurseries</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Reception areas</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Classrooms, tables, chairs and shelves</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Children’s and staff toilets</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Staff room and kitchen</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Sinks, taps and washroom surfaces</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Tea, coffee and food marks</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Dishwasher loading/unloading, if agreed</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Vacuuming and mopping</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Bins and cobweb removal</span></li>
+            </ul>
+          </div>
+
+          <!-- Dental & Healthcare -->
+          <div class="comm-ind-panel hidden flex flex-col gap-4" data-ind-panel="dental" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">medical_services</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Private Dental &amp; Healthcare Practices</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Reception and waiting areas</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Offices and staff rooms</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Agreed non-clinical surface disinfection</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Kitchen counters and coffee machine</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Tea and coffee marks</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Dishwasher loading/unloading, if requested</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Agreed non-clinical toilets and washrooms</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Vacuuming and mopping</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Bins and cobweb removal</span></li>
+            </ul>
+            <p class="text-[13px] italic text-on-surface-variant pt-2 border-t border-outline-variant/20 flex items-start gap-2">
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">info</span>
+              <span>Clinical rooms, instruments and regulated clinical cleaning excluded unless separately assessed and agreed under appropriate procedures.</span>
+            </p>
+          </div>
+
+          <!-- Gyms -->
+          <div class="comm-ind-panel hidden flex flex-col gap-4" data-ind-panel="gyms" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">fitness_center</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Gyms, Fitness, Pilates &amp; Wellness Studios</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Reception and studio areas</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Mirrors, shelves and surfaces</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Agreed equipment sanitising and disinfection</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>High-touch surface sanitising and disinfection</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Changing rooms, showers and toilets</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Staff kitchen and coffee machine</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Tea and coffee marks</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Dishwasher loading/unloading, if requested</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Vacuuming and mopping</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Bins and cobweb removal</span></li>
+            </ul>
+          </div>
+
+          <!-- Restaurants -->
+          <div class="comm-ind-panel hidden flex flex-col gap-4" data-ind-panel="restaurants" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">restaurant</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Restaurants &amp; Small Coffee Shops</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Customer tables, chairs and counters</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Reception and customer seating</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Coffee machine and agreed front-of-house equipment</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Tea, coffee and everyday marks</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Dishwasher loading/unloading, if agreed</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Customer toilets, sinks and taps</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Vacuuming and mopping</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Bins and cobweb removal</span></li>
+            </ul>
+            <p class="text-[13px] italic text-on-surface-variant pt-2 border-t border-outline-variant/20 flex items-start gap-2">
+              <span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">info</span>
+              <span>Kitchen and food-preparation cleaning agreed separately.</span>
+            </p>
+          </div>
+
+          <!-- Serviced Apartments -->
+          <div class="comm-ind-panel hidden flex flex-col gap-4" data-ind-panel="serviced" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">bed</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Serviced Apartments &amp; Short-Let Accommodation (Airbnb)</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Cleaning between guest stays</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Fresh bed linen and towels</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Kitchen and bathroom cleaning</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Vacuuming and mopping</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Bins emptied</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Replenishing amenities, if agreed</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Final check before the next guest</span></li>
+            </ul>
+          </div>
+
+          <!-- Other Commercial -->
+          <div class="comm-ind-panel hidden flex flex-col gap-4" data-ind-panel="other" role="tabpanel">
+            <div class="flex items-center gap-3 pb-3 border-b border-outline-variant/20">
+              <span class="w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">storefront</span></span>
+              <h3 class="font-headline-sm text-[20px] text-primary font-bold">Other Commercial Premises</h3>
+            </div>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 font-body-sm text-[14px] text-on-surface-variant">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Cleaning tailored to your premises</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Agreed areas and cleaning tasks</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Flexible cleaning schedules</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Contact us to discuss your requirements</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALIST SERVICES, AIRBNB, PLANS & BOOKING (CLEAN 4-TAB GUIDE) -->
+    <section class="w-full bg-surface-container-low py-12 lg:py-14 border-t border-outline-variant/25" id="comm-details-hub">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-6">
+        <div class="flex flex-col gap-4">
+          <div>
+            <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">Additional Services &amp; Booking</span>
+            <h2 class="font-headline-lg text-[26px] sm:text-[32px] text-primary font-bold tracking-tight mt-0.5">Specialist Services, Airbnb, Plans &amp; Booking</h2>
+            <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+          </div>
+
+          <div class="w-full grid grid-cols-2 lg:grid-cols-4 gap-2.5" id="comm-tabs" role="tablist">
+            <button aria-selected="true" class="comm-tab scl-faq-tab is-active w-full justify-center whitespace-nowrap" data-comm-tab="specialist" role="tab" type="button">
+              <span class="material-symbols-outlined text-[18px]">auto_awesome</span>
+              <span>Specialist Services</span>
+            </button>
+            <button aria-selected="false" class="comm-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-comm-tab="airbnb" role="tab" type="button">
+              <span class="material-symbols-outlined text-[18px]">bed</span>
+              <span>Airbnb &amp; Short-Lets</span>
+            </button>
+            <button aria-selected="false" class="comm-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-comm-tab="plans" role="tab" type="button">
+              <span class="material-symbols-outlined text-[18px]">event_repeat</span>
+              <span>Flexible Plans</span>
+            </button>
+            <button aria-selected="false" class="comm-tab scl-faq-tab w-full justify-center whitespace-nowrap" data-comm-tab="booking" role="tab" type="button">
+              <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+              <span>How to Book</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 1: SPECIALIST SERVICES -->
+        <div class="comm-tab-panel flex flex-col gap-5" data-comm-panel="specialist" role="tabpanel">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-3">
+              <h3 class="font-headline-sm text-[17px] text-primary font-bold">Periodic Deep Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant">Extra attention beyond your regular cleaning schedule.</p>
+              <ul class="flex flex-col gap-2 font-body-sm text-[13.5px] text-on-surface-variant">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Detailed cleaning of accessible surfaces</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Skirting boards, fixtures and fittings</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Hard-to-reach areas where accessible</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Seasonal or annual deep-clean visits</span></li>
+              </ul>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-3">
+              <h3 class="font-headline-sm text-[17px] text-primary font-bold">Specialist Carpet &amp; Upholstery Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant">Specialist cleaning for commercial carpets, rugs and upholstered furniture.</p>
+              <ul class="flex flex-col gap-2 font-body-sm text-[13.5px] text-on-surface-variant">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Office carpets and rugs</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Meeting rooms, boardrooms and reception areas</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Ballrooms, function rooms and event spaces</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Office chairs and meeting room seating</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Reception chairs, sofas and armchairs</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Upholstered seating in restaurants, clinics and gyms</span></li>
+              </ul>
+            </div>
+
+            <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-3">
+              <h3 class="font-headline-sm text-[17px] text-primary font-bold">One Provider for Both Services</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant">Arrange regular cleaning and specialist services through one provider.</p>
+              <ul class="flex flex-col gap-2 font-body-sm text-[13.5px] text-on-surface-variant">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Regular commercial cleaning</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Optional periodic deep cleaning</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Specialist carpet and rug cleaning</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Upholstery cleaning for chairs and sofas</span></li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>One point of contact to coordinate your services</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Single-open accordions for Specialist Deep Clean & Food Businesses -->
+          <div class="flex flex-col gap-3">
+            <details class="comm-spec-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+              <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16.5px] font-bold text-primary hover:text-secondary transition-colors">
+                <span>Specialist Commercial Deep Cleaning (Full Checklist)</span>
+                <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+              </summary>
+              <div class="px-5 pb-5 pt-3 border-t border-outline-variant/15 flex flex-col gap-4">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                  <div class="bg-[#f4f9ff] rounded-xl p-4 border border-secondary/15 flex flex-col gap-2">
+                    <h4 class="font-headline-sm text-[15.5px] text-primary font-bold">Specialist Services</h4>
+                    <ul class="flex flex-col gap-1.5 font-body-sm text-[13.5px] text-on-surface-variant">
+                      <li>• Commercial and office deep cleaning</li>
+                      <li>• End-of-year and seasonal deep cleaning</li>
+                      <li>• Student accommodation and end-of-term cleaning</li>
+                      <li>• Airbnb and serviced apartment deep cleaning</li>
+                      <li>• Commercial after-builders cleaning</li>
+                      <li>• Post-refurbishment and post-engineering works cleaning</li>
+                      <li>• New-build and pre-opening cleaning</li>
+                      <li>• Vacant commercial premises cleaning</li>
+                      <li>• Other specialist cleaning requirements</li>
+                    </ul>
                   </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16.5px] text-primary font-bold leading-snug">Office &amp; Workplace Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Thorough, dependable cleaning tailored to your premises and working routine.
-                    </p>
+                  <div class="bg-[#f4f9ff] rounded-xl p-4 border border-secondary/15 flex flex-col gap-2">
+                    <h4 class="font-headline-sm text-[15.5px] text-primary font-bold">Deep Cleaning Checklist</h4>
+                    <ul class="flex flex-col gap-1.5 font-body-sm text-[13.5px] text-on-surface-variant">
+                      <li>• Accumulated dust, dirt and grime removal</li>
+                      <li>• Fine construction dust removal following building, refurbishment or engineering works</li>
+                      <li>• Detailed cleaning of fixtures, fittings and accessible high-level areas</li>
+                      <li>• Deep cleaning behind and beneath accessible furniture</li>
+                      <li>• Removal of grease, limescale and stubborn build-up</li>
+                      <li>• Intensive kitchen and washroom cleaning</li>
+                      <li>• Doors, frames, skirting boards and radiators</li>
+                      <li>• Internal windows, frames, tracks and glass partitions</li>
+                      <li>• Cupboards, storage areas and shelving</li>
+                      <li>• Intensive floor cleaning</li>
+                      <li>• Minor paint, plaster and adhesive residue removal, where safe and suitable</li>
+                      <li>• Other cleaning requirements upon request</li>
+                    </ul>
                   </div>
                 </div>
-
-                <!-- 2. Flexible Cleaning Schedules -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">calendar_month</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16.5px] text-primary font-bold leading-snug">Flexible Cleaning Schedules</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Daily, weekly, fortnightly or monthly visits, arranged at a time that suits you, including early mornings or after working hours.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 3. Vetted, Trained & Monitored Team -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">groups</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16.5px] text-primary font-bold leading-snug">Vetted, Trained &amp; Monitored Team</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Carefully vetted cleaners, regular monitoring and random quality spot checks to help maintain excellent standards.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 4. Reliable, Personal Service -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">verified</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16.5px] text-primary font-bold leading-snug">Reliable, Personal Service</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Honest, punctual and dependable service, with the same cleaner wherever possible.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 5. Sanitising & Detailed Cleaning -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">verified_user</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16.5px] text-primary font-bold leading-snug">Sanitising &amp; Detailed Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Thorough cleaning using effective sanitising techniques to support a clean and welcoming workplace.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 6. Cleaning Tools & Equipment -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">cleaning_services</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16.5px] text-primary font-bold leading-snug">Cleaning Tools &amp; Equipment</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      We provide selected professional cleaning tools to help our team achieve a thorough, consistent result.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 7. Carpet & Upholstery Cleaning -->
-                <div class="flex items-start gap-4 py-3 last:pb-0 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">layers</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16.5px] text-primary font-bold leading-snug">Carpet &amp; Upholstery Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Professional steam cleaning for carpets and upholstery is also available as an additional service.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Get in Touch Box -->
-              <div class="bg-[#e8f2ff] border border-secondary/20 rounded-2xl p-4 flex items-center gap-3.5">
-                <div class="w-11 h-11 rounded-xl bg-white text-secondary flex items-center justify-center shrink-0 shadow-xs">
-                  <span class="material-symbols-outlined text-[23px]">mail</span>
-                </div>
-                <p class="font-body-sm text-[13.5px] sm:text-[14px] text-primary leading-snug">
-                  <strong class="font-bold">Get in Touch</strong> — Contact us by email or text to discuss your workplace and cleaning requirements.
+                <p class="text-[13px] italic text-on-surface-variant">
+                  <strong class="text-primary not-italic">Tailored Cleaning Solutions:</strong> Each project is individually assessed and planned according to the size, condition and specific requirements of the premises. Larger projects may require a dedicated team, appropriate products and equipment, and supervision. Scope is agreed before work begins.
                 </p>
               </div>
-            </div>
+            </details>
 
-            <!-- Bottom CTA & Experience Strip -->
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 px-1">
-              <a
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#18458a] to-secondary hover:from-[#12366e] hover:to-[#1f4d91] text-white px-8 py-3.5 rounded-full font-label-md text-[15px] font-bold shadow-md hover:-translate-y-0.5 transition-all cursor-pointer"
-                data-open-showcase-modal
-                href="#contact"
-              >
-                <span>Get a Free Quote</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <div class="inline-flex items-center gap-2.5 text-primary">
-                <span class="material-symbols-outlined text-secondary text-[28px]">workspace_premium</span>
-                <span class="font-headline-md text-[19px] sm:text-[20px] italic font-bold text-primary">20+ Years of Experience</span>
+            <details class="comm-spec-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+              <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16.5px] font-bold text-primary hover:text-secondary transition-colors">
+                <span>Small Restaurants, Pizzerias, Cafés &amp; Takeaways (Pre-Inspection Deep Clean)</span>
+                <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+              </summary>
+              <div class="px-5 pb-5 pt-3 border-t border-outline-variant/15 flex flex-col gap-3">
+                <p class="font-body-sm text-[14px] text-on-surface-variant">
+                  Specialist deep cleaning for small food businesses, including preparation for local authority food hygiene inspections and follow-up visits.
+                </p>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 font-body-sm text-[13.5px] text-on-surface-variant">
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Intensive degreasing and grime removal</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Food preparation surfaces and worktops</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Kitchen walls, tiles and splashbacks</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Accessible areas behind and beneath equipment</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Ovens and cooking equipment, as agreed</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Cupboards and storage areas</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Intensive floor cleaning and degreasing</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Sinks, washrooms and customer areas</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Pre-inspection and follow-up cleaning</span></li>
+                  <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[17px] shrink-0 mt-0.5">check_circle</span><span>Other requirements upon request</span></li>
+                </ul>
+                <p class="text-[12.5px] italic text-on-surface-variant pt-1">
+                  The service is tailored to the size, condition and agreed requirements of the premises. Industrial kitchens and specialist extraction duct cleaning are excluded. Cleaning supports inspection preparation but does not guarantee a hygiene rating.
+                </p>
               </div>
-            </div>
+            </details>
+          </div>
+        </div>
+
+        <!-- TAB 2: AIRBNB & SHORT-LET CLEANING -->
+        <div class="comm-tab-panel hidden flex flex-col gap-5" data-comm-panel="airbnb" id="airbnb" role="tabpanel">
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+            <h3 class="font-headline-sm text-[17.5px] text-primary font-bold">Our Main Airbnb Coverage Areas</h3>
+            <p class="font-body-sm text-[14px] text-on-surface-variant leading-relaxed">
+              Due to the flexible and time-sensitive nature of guest changeovers, our Airbnb service is focused primarily on areas where our local cleaning teams are readily available: <strong class="text-primary">Chelsea, Fulham, Parsons Green, Imperial Wharf, Sands End, West Brompton, South Kensington, Kensington, Hammersmith, Putney, Battersea and surrounding areas.</strong>
+            </p>
+            <p class="font-body-sm text-[13.5px] font-bold text-secondary">For other locations, please contact us to discuss availability.</p>
           </div>
 
+          <div class="bg-surface-container-lowest p-6 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-3">
+            <h3 class="font-headline-sm text-[17.5px] text-primary font-bold">Guest Changeover Checklist</h3>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-2.5 font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Changing bed linen and preparing beds; replacing towels according to guest numbers.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Replenishing toilet rolls, hand soap, toiletries and other guest essentials.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Setting up welcome and breakfast baskets using host-provided supplies.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Checking, emptying and cleaning the fridge; removing leftover food as instructed.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Basic functional checks of televisions, fridge, oven, microwave, kettle and toaster.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Reporting visible damage, breakages, faults and stock shortages to the host.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Dropping off used linen and towels at a local laundry, as agreed.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Emptying bins and replacing bin liners.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Cleaning bedrooms, bathrooms, kitchens and living areas; dusting, wiping, vacuuming and mopping.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Final presentation checks before guest arrival.</span></li>
+              <li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">check_circle</span><span>Periodic deep cleaning, by arrangement.</span></li>
+            </ul>
+            <p class="text-[12.5px] italic text-on-surface-variant pt-2 border-t border-outline-variant/20">
+              Cleaning supplies are provided by the host. Shopping, technical inspections and repairs are not included.
+            </p>
+          </div>
+        </div>
+
+        <!-- TAB 3: FLEXIBLE PLANS -->
+        <div class="comm-tab-panel hidden flex flex-col gap-5" data-comm-panel="plans" role="tabpanel">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <div class="bg-surface-container-lowest p-6 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-3">
+              <h3 class="font-headline-sm text-[18px] text-primary font-bold">Regular Cleaning Visits</h3>
+              <p class="font-body-sm text-[14px] text-on-surface-variant leading-relaxed">
+                We offer scheduled commercial cleaning on a weekly, fortnightly or monthly basis. Cleaning can be arranged at suitable times, including early mornings or after normal working hours, to help minimise disruption to your business.
+              </p>
+              <p class="font-body-sm text-[14px] text-on-surface-variant leading-relaxed">
+                Where possible, we aim to provide continuity with the same cleaner for regular appointments.
+              </p>
+            </div>
+            <div class="bg-surface-container-lowest p-6 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-3">
+              <h3 class="font-headline-sm text-[18px] text-primary font-bold">Reliable Service &amp; Quality Checks</h3>
+              <ul class="flex flex-col gap-2.5 font-body-sm text-[14px] text-on-surface-variant leading-relaxed">
+                <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Cleaning routines agreed around your workplace.</span></li>
+                <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Cleaning products and selected tools provided for the service.</span></li>
+                <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Attention to detail across offices and shared areas.</span></li>
+                <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Periodic spot checks to help maintain service standards.</span></li>
+                <li class="flex items-start gap-2.5"><span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">check_circle</span><span>Communication by email or text when you need us.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: HOW TO BOOK -->
+        <div class="comm-tab-panel hidden flex flex-col gap-5" data-comm-panel="booking" id="booking" role="tabpanel">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+              <span class="w-8 h-8 rounded-full bg-secondary text-white font-bold text-[13.5px] flex items-center justify-center">1</span>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Tell us about your premises</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+                Share your address, type of premises, approximate size and cleaning requirements.
+              </p>
+            </div>
+            <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+              <span class="w-8 h-8 rounded-full bg-secondary text-white font-bold text-[13.5px] flex items-center justify-center">2</span>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Discuss your preferred schedule</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+                Let us know how often you need cleaning and which days and times suit your business.
+              </p>
+            </div>
+            <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+              <span class="w-8 h-8 rounded-full bg-secondary text-white font-bold text-[13.5px] flex items-center justify-center">3</span>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Receive a tailored quotation</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+                We will prepare a quotation based on the agreed scope, staffing, products and equipment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        // 8-Industry Checklist Switcher
+        const indTabs = document.querySelectorAll(".comm-ind-tab");
+        const indPanels = document.querySelectorAll(".comm-ind-panel");
+        indTabs.forEach((tab) => {
+          tab.addEventListener("click", () => {
+            const name = tab.getAttribute("data-ind-tab");
+            indTabs.forEach((t) => {
+              const active = t === tab;
+              t.classList.toggle("is-active", active);
+              t.setAttribute("aria-selected", String(active));
+            });
+            indPanels.forEach((p) => {
+              p.classList.toggle("hidden", p.getAttribute("data-ind-panel") !== name);
+            });
+          });
+        });
+
+        // 4-Tab Practical Details Switcher
+        const commTabs = document.querySelectorAll(".comm-tab");
+        const commPanels = document.querySelectorAll(".comm-tab-panel");
+        commTabs.forEach((tab) => {
+          tab.addEventListener("click", () => {
+            const name = tab.getAttribute("data-comm-tab");
+            commTabs.forEach((t) => {
+              const active = t === tab;
+              t.classList.toggle("is-active", active);
+              t.setAttribute("aria-selected", String(active));
+            });
+            commPanels.forEach((p) => {
+              p.classList.toggle("hidden", p.getAttribute("data-comm-panel") !== name);
+            });
+          });
+        });
+
+        // Single-open accordion for Specialist Deep Clean panels & FAQs
+        document.addEventListener("DOMContentLoaded", () => {
+          document.querySelectorAll(".comm-spec-item, .comm-faq-item").forEach((item) => {
+            const summary = item.querySelector("summary");
+            if (!summary) return;
+            const groupClass = item.classList.contains("comm-spec-item") ? ".comm-spec-item" : ".comm-faq-item";
+            summary.addEventListener("click", () => {
+              if (!item.open) {
+                document.querySelectorAll(groupClass).forEach((other) => {
+                  if (other !== item && other.open) {
+                    const otherSummary = other.querySelector("summary");
+                    if (otherSummary) otherSummary.click();
+                    else other.open = false;
+                  }
+                });
+              }
+            });
+          });
+        });
+      })();
+    </script>
+
+    <!-- DEDICATED COMMERCIAL CLEANING FAQs SECTION (SINGLE-OPEN ACCORDION) -->
+    <section class="w-full bg-surface py-12 lg:py-14 border-t border-outline-variant/25" id="comm-faq">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">Common Questions</span>
+            <h2 class="font-headline-lg text-[26px] sm:text-[32px] text-primary font-bold tracking-tight mt-0.5">Frequently Asked Questions</h2>
+            <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+          </div>
+          <a class="inline-flex items-center gap-1.5 text-secondary font-bold text-[14px] hover:text-primary transition-colors" href="faq.html">
+            <span>View All FAQs</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <details class="comm-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden" open>
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>What commercial cleaning services do you provide, and can you accommodate flexible hours?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              We provide tailored office and workplace cleaning, including reception areas, meeting rooms, workspaces, communal areas, kitchens and washrooms. Daily, weekly and personalised schedules, including early morning and evening visits, help minimise disruption. Professional carpet and upholstery cleaning can also be incorporated into your programme.
+            </div>
+          </details>
+
+          <details class="comm-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>How do you maintain commercial cleaning quality and consistency?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Our domestic cleaning and housekeeping experience brings attention to detail to commercial environments, including frequently touched surfaces, marks on desks and walls, waste and recycling bins, external office equipment surfaces and overlooked areas. We aim to provide dedicated cleaners, management support, ongoing communication, quality checks and replacement cover subject to availability. For a quotation, contact us with your business location, property size, schedule and requirements.
+            </div>
+          </details>
+
+          <details class="comm-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>Can I combine carpet and upholstery cleaning with other cleaning services?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Absolutely! With advance booking, we can coordinate professional carpet steam cleaning and upholstery cleaning alongside end of tenancy, deep, move-in or other suitable services on the same day, subject to availability. This saves time and gives you the convenience of one trusted company.
+            </div>
+          </details>
+
+          <details class="comm-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>Are your cleaners experienced, trained and vetted?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Our cleaners are carefully selected based on experience, reliability, honesty and professionalism. We carry out relevant documentation and reference checks and provide guidance, training and ongoing management support.
+            </div>
+          </details>
+
+          <details class="comm-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>What happens if I am unhappy with my cleaning service?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Your satisfaction matters to us. Please let us know through your communication channel or contact management directly. We will look into your concerns and work with you to find a suitable solution, which may include a follow-up inspection or arranging improvements where appropriate. We value constructive feedback.
+            </div>
+          </details>
         </div>
       </div>
     </section>

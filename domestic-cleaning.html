@@ -131,29 +131,52 @@
     <!-- HERO / MAIN DOMESTIC CLEANING SHOWCASE -->
     <section class="w-full bg-gradient-to-b from-[#e6f3ff] via-[#eef7ff] to-[#e4f1fe] py-10 lg:py-14 relative overflow-hidden">
       <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-          <!-- Left Column: Intro, Coverage Note & Photo -->
-          <div class="lg:col-span-5 flex flex-col gap-5" data-animate="fade-left">
-            <div class="flex flex-col gap-2.5">
+          <!-- Left Column: Intro, Coverage & Primary CTA -->
+          <div class="lg:col-span-6 flex flex-col gap-4" data-animate="fade-left">
+            <div class="flex flex-col gap-2">
               <span class="font-label-caps text-[12px] uppercase tracking-[0.16em] text-secondary font-extrabold">
                 Our Services
               </span>
-              <h1 class="font-headline-lg text-[34px] sm:text-[42px] lg:text-[44px] text-primary font-bold tracking-tight leading-[1.12]">
+              <h1 class="font-headline-lg text-[34px] sm:text-[42px] lg:text-[46px] text-primary font-bold tracking-tight leading-[1.12]">
                 Domestic <span class="text-secondary italic">Cleaning Services</span>
               </h1>
               <div class="w-40 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1"></div>
-              <p class="font-body-md text-[14.5px] sm:text-[15.5px] text-on-surface-variant leading-relaxed mt-2">
-                Established in 2006, we provide friendly, hardworking and flexible domestic cleaning services delivered by a professionally trained and vetted uniformed team. We aim to provide continuity wherever possible, with cover arranged when your regular cleaner is unavailable. Our service is quality-monitored through WhatsApp groups connecting the client, cleaner and supervisor to support communication, coordination and feedback.
-              </p>
-              <p class="font-body-sm text-[14px] sm:text-[14.5px] text-primary leading-relaxed mt-1">
-                <strong class="font-bold">We cover Fulham, Chelsea</strong> and surrounding areas in South West London, with more limited availability in South East London and other areas by arrangement.
+              <p class="font-body-md text-[15px] sm:text-[15.5px] text-on-surface-variant leading-relaxed mt-2">
+                Established in 2006, we provide friendly, hardworking and flexible domestic cleaning services delivered by a professionally trained and vetted uniformed team — quality-monitored through dedicated WhatsApp groups connecting client, cleaner and supervisor.
               </p>
             </div>
 
-            <!-- Service Feature Image (Existing image preserved until updated photo is provided) -->
+            <!-- Coverage Pill -->
+            <div class="inline-flex items-center gap-2 bg-surface-container-lowest/90 border border-secondary/20 px-4 py-2 rounded-full shadow-xs w-fit">
+              <span class="material-symbols-outlined text-secondary text-[19px]">location_on</span>
+              <span class="font-body-sm text-[13.5px] text-primary font-bold">
+                Covering <span class="text-secondary italic">Fulham, Chelsea</span> &amp; South West London (other areas by arrangement)
+              </span>
+            </div>
+
+            <!-- Primary CTA & Experience -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a
+                class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#18458a] to-secondary hover:from-[#12366e] hover:to-[#1f4d91] text-white px-7 py-3.5 rounded-full font-label-md text-[15px] font-bold shadow-md transition-all cursor-pointer"
+                data-open-showcase-modal
+                href="#contact"
+              >
+                <span>Get a Free Quote</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <div class="inline-flex items-center gap-2 text-primary">
+                <span class="material-symbols-outlined text-secondary text-[26px]">workspace_premium</span>
+                <span class="font-headline-md text-[18px] italic font-bold text-primary">20+ Years of Experience</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Service Photo & 4 Compact Trust Badges -->
+          <div class="lg:col-span-6 flex flex-col gap-4" data-animate="fade-right">
             <div class="relative rounded-2xl overflow-hidden bg-surface-container-lowest p-2.5 shadow-lg border border-secondary/15">
-              <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-surface-container">
+              <div class="relative rounded-xl overflow-hidden aspect-[16/10] bg-surface-container">
                 <img
                   alt="Super Cleaners London Domestic Cleaning Services in Fulham &amp; Chelsea"
                   class="w-full h-full object-cover scl-img-zoom"
@@ -161,172 +184,31 @@
                 />
               </div>
             </div>
-          </div>
 
-          <!-- Right Column: 5 Domestic Services + Full Room-by-Room Checklist -->
-          <div class="lg:col-span-7 flex flex-col gap-5" data-animate="fade-right">
-            <div class="bg-surface-container-lowest rounded-3xl p-5 sm:p-6 lg:p-7 shadow-lg border border-secondary/15 flex flex-col gap-5">
-
-              <!-- 5 Core Domestic Services -->
-              <div class="flex flex-col divide-y divide-outline-variant/25">
-
-                <!-- 1. Regular House Cleaning -->
-                <div class="flex items-start gap-4 py-2.5 first:pt-0 group">
-                  <div class="w-10 h-10 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[22px]">calendar_month</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16px] text-primary font-bold leading-snug">Regular House Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
-                      Ongoing cleaning on a daily, weekly or fortnightly basis.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 2. Housekeeping -->
-                <div class="flex items-start gap-4 py-2.5 group">
-                  <div class="w-10 h-10 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[22px]">checkroom</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16px] text-primary font-bold leading-snug">Housekeeping</h2>
-                    <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
-                      Laundry, ironing, folding and wardrobe organisation.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 3. One-Off House Cleaning -->
-                <div class="flex items-start gap-4 py-2.5 group">
-                  <div class="w-10 h-10 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[22px]">auto_awesome</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16px] text-primary font-bold leading-snug">One-Off House Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
-                      Flexible one-time bookings with hourly pricing; products and tools can be supplied if arranged.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 4. Deep Cleaning -->
-                <div class="flex items-start gap-4 py-2.5 group">
-                  <div class="w-10 h-10 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[22px]">layers</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16px] text-primary font-bold leading-snug">Deep Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
-                      Detailed cleaning including limescale, mould and grease removal.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 5. Airbnb Cleaning -->
-                <div class="flex items-start gap-4 py-2.5 last:pb-0 group">
-                  <div class="w-10 h-10 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[22px]">bed</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[16px] text-primary font-bold leading-snug">Airbnb Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
-                      Cleaning between guest stays, with advance booking; mainly Fulham, Chelsea and nearby areas.
-                    </p>
-                  </div>
-                </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">groups</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Same Cleaner Continuity</span>
               </div>
-
-              <!-- Domestic Cleaning Checklist Header -->
-              <div class="bg-[#e8f2ff] border border-secondary/20 rounded-xl px-4 py-2.5 flex items-center gap-2.5">
-                <span class="material-symbols-outlined text-secondary text-[22px]">fact_check</span>
-                <h3 class="font-headline-sm text-[15.5px] sm:text-[16px] text-primary font-bold">
-                  Domestic Cleaning Checklist – What's Included
-                </h3>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">chat</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">WhatsApp Monitoring</span>
               </div>
-
-              <!-- 6-Area Checklist Table -->
-              <div class="flex flex-col divide-y divide-outline-variant/25 text-[13px] sm:text-[13.5px]">
-                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 py-2.5 first:pt-0 items-start">
-                  <div class="sm:col-span-4 flex items-center gap-2 font-bold text-primary">
-                    <span class="material-symbols-outlined text-secondary text-[20px] shrink-0">home</span>
-                    <span>General throughout home</span>
-                  </div>
-                  <p class="sm:col-span-8 text-on-surface-variant leading-relaxed">
-                    Dusting, wiping and polishing accessible surfaces, mirrors and glass, skirting boards, switches and handles, vacuuming, mopping, bins and tidying.
-                  </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 py-2.5 items-start">
-                  <div class="sm:col-span-4 flex items-center gap-2 font-bold text-primary">
-                    <span class="material-symbols-outlined text-secondary text-[20px] shrink-0">bathtub</span>
-                    <span>Bathrooms</span>
-                  </div>
-                  <p class="sm:col-span-8 text-on-surface-variant leading-relaxed">
-                    Toilets including inside bowl, baths, showers and screens, tiles, sinks and taps, mirrors, cabinets, shelves, floors and bins.
-                  </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 py-2.5 items-start">
-                  <div class="sm:col-span-4 flex items-center gap-2 font-bold text-primary">
-                    <span class="material-symbols-outlined text-secondary text-[20px] shrink-0">kitchen</span>
-                    <span>Kitchens</span>
-                  </div>
-                  <p class="sm:col-span-8 text-on-surface-variant leading-relaxed">
-                    Worktops, sinks and taps, cupboard fronts and interiors where requested, hob, appliance exteriors, microwave, oven and fridge inside/outside when requested, splashbacks, tables, chairs, floors, bins and organisation.
-                  </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 py-2.5 items-start">
-                  <div class="sm:col-span-4 flex items-center gap-2 font-bold text-primary">
-                    <span class="material-symbols-outlined text-secondary text-[20px] shrink-0">bed</span>
-                    <span>Bedrooms</span>
-                  </div>
-                  <p class="sm:col-span-8 text-on-surface-variant leading-relaxed">
-                    Dusting and polishing, making beds, bedside tables, mirrors, accessible wardrobes, tidying, vacuuming, mopping and bins.
-                  </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 py-2.5 items-start">
-                  <div class="sm:col-span-4 flex items-center gap-2 font-bold text-primary">
-                    <span class="material-symbols-outlined text-secondary text-[20px] shrink-0">weekend</span>
-                    <span>Living / common areas</span>
-                  </div>
-                  <p class="sm:col-span-8 text-on-surface-variant leading-relaxed">
-                    Shelves, furniture, coffee/side tables, TV stands, sofas vacuumed, cushions straightened and pillows fluffed, rugs carefully lifted where possible, floors vacuumed/mopped, items returned to place.
-                  </p>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 py-2.5 last:pb-0 items-start">
-                  <div class="sm:col-span-4 flex items-center gap-2 font-bold text-primary">
-                    <span class="material-symbols-outlined text-secondary text-[20px] shrink-0">stairs</span>
-                    <span>Hallways / landings / entrances</span>
-                  </div>
-                  <p class="sm:col-span-8 text-on-surface-variant leading-relaxed">
-                    Surfaces, shelves, doors, handles, switches, mirrors, skirting boards, runners, vacuuming and mopping.
-                  </p>
-                </div>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">verified_user</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Vetted &amp; Uniformed</span>
               </div>
-
-              <!-- Checklist Footnote -->
-              <div class="flex items-start gap-2.5 pt-2 border-t border-outline-variant/25 text-[12.5px] italic text-on-surface-variant">
-                <span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">info</span>
-                <p>Tasks depend on the service booked, property size/condition and time allocated; extra or detailed tasks may require more time.</p>
-              </div>
-            </div>
-
-            <!-- Bottom CTA & Experience Strip -->
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 px-1">
-              <a
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#18458a] to-secondary hover:from-[#12366e] hover:to-[#1f4d91] text-white px-8 py-3.5 rounded-full font-label-md text-[15px] font-bold shadow-md hover:-translate-y-0.5 transition-all cursor-pointer"
-                data-open-showcase-modal
-                href="#contact"
-              >
-                <span>Get a Free Quote</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <div class="inline-flex items-center gap-2.5 text-primary">
-                <span class="material-symbols-outlined text-secondary text-[28px]">workspace_premium</span>
-                <span class="font-headline-md text-[19px] sm:text-[20px] italic font-bold text-primary">20+ Years of Experience</span>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">event_available</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Absence Cover Arranged</span>
               </div>
             </div>
           </div>
@@ -334,6 +216,235 @@
         </div>
       </div>
     </section>
+
+    <!-- OUR DOMESTIC CLEANING SERVICES (BALANCED 3-COLUMN GRID) -->
+    <section class="w-full bg-surface py-12 lg:py-14 border-t border-outline-variant/25" id="services">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-7">
+        <div class="max-w-2xl" data-animate="fade-up">
+          <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">What We Offer</span>
+          <h2 class="font-headline-lg text-[28px] sm:text-[34px] text-primary font-bold tracking-tight mt-0.5">Domestic &amp; Housekeeping Options</h2>
+          <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">calendar_month</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Regular House Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Ongoing cleaning on a daily, weekly or fortnightly basis with continuity wherever possible.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">checkroom</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Housekeeping</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Laundry, ironing, folding, changing bed linen and wardrobe organisation.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">auto_awesome</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">One-Off House Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Flexible one-time bookings with hourly pricing; products and tools can be supplied if arranged.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">layers</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Deep Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Detailed cleaning including limescale, mould and grease removal across your home.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">bed</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Airbnb Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Cleaning between guest stays, with advance booking; mainly Fulham, Chelsea and nearby areas.</p>
+            </div>
+          </div>
+          <div class="bg-[#eef6ff] p-5 rounded-2xl border border-secondary/20 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary text-white flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">support_agent</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Personal Management Support</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Direct coordination with Myriam and our supervisors for feedback, cover and flexible scheduling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOMESTIC CLEANING CHECKLIST (SYMMETRICAL 3x2 ROOM GRID) -->
+    <section class="w-full bg-surface-container-low py-12 lg:py-14 border-t border-outline-variant/25" id="checklist">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-6">
+        <div class="max-w-3xl" data-animate="fade-up">
+          <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">Room-by-Room Scope</span>
+          <h2 class="font-headline-lg text-[26px] sm:text-[32px] text-primary font-bold tracking-tight mt-0.5">Domestic Cleaning Checklist – What's Included</h2>
+          <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+            <div class="flex items-center gap-2.5 font-bold text-primary">
+              <span class="w-9 h-9 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">home</span></span>
+              <h3 class="font-headline-sm text-[16px]">General throughout home</h3>
+            </div>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+              Dusting, wiping and polishing accessible surfaces, mirrors and glass, skirting boards, switches and handles, vacuuming, mopping, bins and tidying.
+            </p>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+            <div class="flex items-center gap-2.5 font-bold text-primary">
+              <span class="w-9 h-9 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">bathtub</span></span>
+              <h3 class="font-headline-sm text-[16px]">Bathrooms</h3>
+            </div>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+              Toilets including inside bowl, baths, showers and screens, tiles, sinks and taps, mirrors, cabinets, shelves, floors and bins.
+            </p>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+            <div class="flex items-center gap-2.5 font-bold text-primary">
+              <span class="w-9 h-9 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">kitchen</span></span>
+              <h3 class="font-headline-sm text-[16px]">Kitchens</h3>
+            </div>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+              Worktops, sinks and taps, cupboard fronts and interiors where requested, hob, appliance exteriors, microwave, oven and fridge inside/outside when requested, splashbacks, tables, chairs, floors, bins and organisation.
+            </p>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+            <div class="flex items-center gap-2.5 font-bold text-primary">
+              <span class="w-9 h-9 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">bed</span></span>
+              <h3 class="font-headline-sm text-[16px]">Bedrooms</h3>
+            </div>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+              Dusting and polishing, making beds, bedside tables, mirrors, accessible wardrobes, tidying, vacuuming, mopping and bins.
+            </p>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+            <div class="flex items-center gap-2.5 font-bold text-primary">
+              <span class="w-9 h-9 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">weekend</span></span>
+              <h3 class="font-headline-sm text-[16px]">Living / common areas</h3>
+            </div>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+              Shelves, furniture, coffee/side tables, TV stands, sofas vacuumed, cushions straightened and pillows fluffed, rugs carefully lifted where possible, floors vacuumed/mopped, items returned to place.
+            </p>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex flex-col gap-2">
+            <div class="flex items-center gap-2.5 font-bold text-primary">
+              <span class="w-9 h-9 rounded-xl bg-secondary-fixed/70 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">stairs</span></span>
+              <h3 class="font-headline-sm text-[16px]">Hallways / landings / entrances</h3>
+            </div>
+            <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed">
+              Surfaces, shelves, doors, handles, switches, mirrors, skirting boards, runners, vacuuming and mopping.
+            </p>
+          </div>
+        </div>
+
+        <p class="flex items-start gap-2 text-[13px] italic text-on-surface-variant">
+          <span class="material-symbols-outlined text-secondary text-[18px] shrink-0 mt-0.5">info</span>
+          <span>Tasks depend on the service booked, property size/condition and time allocated; extra or detailed tasks may require more time.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- DEDICATED DOMESTIC CLEANING FAQs SECTION (SINGLE-OPEN ACCORDION) -->
+    <section class="w-full bg-surface-container-low py-12 lg:py-14 border-t border-outline-variant/25" id="dom-faq">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">Common Questions</span>
+            <h2 class="font-headline-lg text-[26px] sm:text-[32px] text-primary font-bold tracking-tight mt-0.5">Frequently Asked Questions</h2>
+            <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+          </div>
+          <a class="inline-flex items-center gap-1.5 text-secondary font-bold text-[14px] hover:text-primary transition-colors" href="faq.html">
+            <span>View All FAQs</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <details class="dom-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden" open>
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>What is the minimum booking time, and how many hours do I need?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Regular domestic cleaning generally starts from three hours per visit, taking into account travel time and expenses. As a guide, 1–2 bedrooms and one bathroom may require three hours; 2–3 bedrooms and two bathrooms around four hours; 3–4 bedrooms and three bathrooms around five to six hours; larger homes generally six hours or more. Layout, condition, floors and priorities affect the time needed. We can review hours after the initial visits. One-off and professional cleaning minimums may differ.
+            </div>
+          </details>
+
+          <details class="dom-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>Will I have the same cleaner for every regular visit?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              We offer daily, several times a week, weekly and fortnightly visits, subject to availability. We aim to provide the same dedicated cleaner so they become familiar with your home and preferences. If your usual cleaner is unwell or on holiday, we will do our best to arrange suitable cover.
+            </div>
+          </details>
+
+          <details class="dom-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>Can I request additional tasks during my cleaning visit?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Of course! Please discuss additional tasks with management in advance so we can allocate sufficient time and suitable products. Laundry, ironing, changing bed linen, accessible internal windows, ovens and fridges can be arranged depending on the service and time available.
+            </div>
+          </details>
+
+          <details class="dom-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>What is the difference between a domestic cleaner and a housekeeper?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              A domestic cleaner maintains bathrooms, kitchens, bedrooms and living areas, including dusting, vacuuming and mopping. Housekeeping also includes laundry, hanging clothes to dry, ironing, folding, changing bed linen, tidying, organising wardrobes and other agreed household tasks. Housekeeping may require longer or more frequent visits.
+            </div>
+          </details>
+
+          <details class="dom-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>Do I need an initial one-off or deep clean before starting regular cleaning?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Not necessarily. If your property requires more detailed attention, we may recommend an initial one-off or deep clean so future visits can focus on maintaining cleanliness rather than catching up with accumulated work.
+            </div>
+          </details>
+
+          <details class="dom-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>What is the difference between regular, one-off and deep cleaning?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Regular cleaning maintains your home through scheduled visits. One-off cleaning provides occasional assistance without a regular commitment. Deep cleaning involves more intensive, detailed work beyond routine cleaning. Time and scope depend on the property’s size, condition and priorities.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        const items = Array.from(document.querySelectorAll(".dom-faq-item"));
+        items.forEach((item) => {
+          const summary = item.querySelector("summary");
+          if (!summary) return;
+          summary.addEventListener("click", () => {
+            if (!item.open) {
+              items.forEach((other) => {
+                if (other !== item && other.open) {
+                  const otherSummary = other.querySelector("summary");
+                  if (otherSummary) otherSummary.click();
+                  else other.open = false;
+                }
+              });
+            }
+          });
+        });
+      })();
+    </script>
 
     <!-- EXPLORE OTHER CLEANING SERVICES -->
     <section class="w-full bg-surface py-12 lg:py-16 border-t border-outline-variant/25">

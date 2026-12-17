@@ -127,9 +127,9 @@
     </div>
 
     <!-- MAIN ABOUT SHOWCASE SECTION -->
-    <section class="w-full bg-gradient-to-b from-[#e6f3ff] via-[#eef7ff] to-surface py-10 lg:py-14 relative overflow-hidden">
+    <section class="w-full bg-gradient-to-b from-[#e6f3ff] via-[#eef7ff] to-surface py-10 lg:py-14 relative overflow-clip">
       <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin">
-        <div class="relative rounded-3xl bg-surface-container-lowest border border-outline-variant/35 shadow-xl overflow-hidden p-5 sm:p-6 lg:p-8">
+        <div class="relative rounded-3xl bg-surface-container-lowest border border-outline-variant/35 shadow-xl overflow-clip p-5 sm:p-6 lg:p-8">
           <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-secondary-fixed/40 pointer-events-none blur-3xl"></div>
           <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-rose-100/60 pointer-events-none blur-3xl"></div>
 
@@ -156,8 +156,8 @@
             </div>
 
             <!-- Founder Portrait & Story Split -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
-              <div class="lg:col-span-4 flex justify-center" data-animate="fade-left">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+              <div class="lg:col-span-4 flex justify-center lg:sticky lg:top-28" data-animate="fade-left">
                 <div class="relative w-full max-w-md lg:max-w-none rounded-2xl bg-surface-container-low p-2.5 shadow-lg border border-outline-variant/30 group" data-tilt-card data-tilt-max="3">
                   <div class="relative rounded-xl overflow-hidden w-full bg-surface-container">
                     <img
@@ -192,20 +192,37 @@
 
                 <div class="flex flex-col gap-2.5 text-on-surface-variant font-body-md text-[14.5px] sm:text-[15px]">
                   <p class="leading-[1.6]">
-                    Super Cleaners London was <strong class="text-secondary font-semibold">founded in 2006</strong> by <strong class="text-primary font-bold">Myriam Andrade</strong>, a Peruvian Latina, with a passion for cleaning and a clear goal: to provide a reliable, personal and high-quality service for homes and businesses across London.
+                    <strong class="text-primary font-bold">Super Cleaners London</strong> was <strong class="text-secondary font-semibold">founded in 2006</strong> by <strong class="text-primary font-bold">Myriam Andrade</strong>, a Peruvian entrepreneur with a background in Business Administration, specialising in Marketing.
                   </p>
                   <p class="leading-[1.6]">
-                    We are a <strong class="text-secondary font-semibold">family-run company</strong> with a dedicated team of <strong class="text-primary font-bold">Latina women</strong>. We provide a complete range of cleaning services, including <strong class="text-secondary font-semibold">Domestic Cleaning Services</strong> for homes, <strong class="text-secondary font-semibold">Commercial</strong> and other <strong class="text-secondary font-semibold">Professional Cleaning Services</strong> for businesses and offices, and specialist <strong class="text-secondary font-semibold">Carpet and Upholstery Cleaning Services</strong> to keep your spaces fresh, clean and well maintained.
+                    With a clear entrepreneurial vision, Myriam invested time in market research and deliberately chose to work as a cleaner for an established British cleaning company. Her aim was to understand the industry from within before launching and managing her own business.
                   </p>
                   <p class="leading-[1.6]">
-                    We may not have millions of customers, but we do have <strong class="text-secondary font-semibold">hundreds of happy, loyal customers</strong> who trust us and value our work. We keep in touch with them to ensure our high standards are consistently maintained.
+                    Clients frequently sent emails praising her dedication, professionalism and attention to detail. From tackling stubborn limescale and mould to carrying out minor repairs and treating antiques with particular care, she consistently sought to go beyond routine cleaning. In recognition of this feedback, the company’s owner invited her to train other cleaners.
                   </p>
                   <p class="leading-[1.6]">
-                    We believe in simple, friendly and straightforward communication — no complicated contracts. We are <strong class="text-secondary font-semibold">flexible</strong> and happy to adjust and adapt to each customer's individual needs, whether it's a regular service or a one-off clean.
+                    This experience sparked a genuine passion for the cleaning industry and continuous learning. Myriam developed extensive practical knowledge of cleaning products, different surfaces and specialist techniques, and gradually created her own system of working and training.
                   </p>
                   <p class="leading-[1.6]">
-                    Myriam, our Founder and CEO, personally handles all customer service enquiries and is always <strong class="text-secondary font-semibold">available and happy to help and assist.</strong> We take great pride in what we do, and our goal is to continue delivering a professional, reliable and caring service, with <strong class="text-secondary font-semibold">outstanding results every time.</strong>
+                    Encouraged by a regular private client who recognised her potential and recommended her to friends, Myriam felt ready to lead her own team. That was the beginning of <strong class="text-primary font-bold">Super Cleaners London</strong>. Our business has grown through trust, word-of-mouth recommendations and lasting relationships, from neighbour to neighbour.
                   </p>
+                  <p class="leading-[1.6]">
+                    Myriam believes that quality begins with respecting and supporting the people who deliver the service. She provides her team with uniforms and appropriate working tools and equipment, according to the service. She also recognises the importance of clients providing suitable products and equipment where agreed, so cleaners can work effectively and care for each property properly.
+                  </p>
+                  <p class="leading-[1.6]">
+                    The COVID-19 pandemic was one of our greatest challenges. Thanks to our dedicated team and loyal clients, we rebuilt our business, expanded and refined our professional services, and emerged stronger, like a phoenix rising from the ashes. We remain deeply grateful to those who stood by us.
+                  </p>
+                  <p class="leading-[1.6]">
+                    Today, we are a <strong class="text-secondary font-semibold">family-run cleaning company</strong> offering <strong class="text-secondary font-semibold">Domestic Cleaning &amp; Housekeeping</strong>, <strong class="text-secondary font-semibold">Commercial Cleaning</strong>, <strong class="text-secondary font-semibold">Professional Cleaning</strong> and specialist <strong class="text-secondary font-semibold">Carpet &amp; Upholstery Cleaning</strong>. We continually invest in learning, improving and developing our services, with a commitment to high standards and lasting customer relationships.
+                  </p>
+                </div>
+
+                <div class="relative bg-secondary-fixed/35 border border-secondary/15 rounded-2xl p-4 lg:p-5 shadow-sm mt-1">
+                  <span class="font-display-hero text-[50px] leading-none text-secondary/45 font-bold absolute -top-2 left-3.5 pointer-events-none">“</span>
+                  <blockquote class="font-headline-md text-[18px] sm:text-[19.5px] font-bold italic text-primary leading-relaxed pl-7 relative z-10">
+                    My roots are Latin American, but my heart is English. London is my home, where my life and my family are. My family and my business are my two greatest passions. I dedicate myself wholeheartedly to Super Cleaners London, always striving to learn, improve and deliver a better service. Our business thrives thanks to the trust and loyalty of our clients and the dedication of our team. For that, I will always be truly grateful.
+                  </blockquote>
+                  <p class="font-label-sm text-[13.5px] font-bold text-primary pl-7 mt-2.5">Myriam Andrade – Founder &amp; CEO</p>
                 </div>
               </div>
             </div>
@@ -216,7 +233,7 @@
                 <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0">
                   <span class="material-symbols-outlined text-[20px]">calendar_month</span>
                 </span>
-                <span class="font-label-sm text-[12.5px] font-bold text-primary leading-tight">Est. 2006 in London</span>
+                <span class="font-label-sm text-[12.5px] font-bold text-primary leading-tight">Established in 2006</span>
               </div>
               <div class="scl-about-pill lg:flex-1 flex items-center gap-2.5 bg-surface-container-low/90 border border-secondary/15 px-3 py-2.5 rounded-2xl">
                 <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0">
@@ -228,7 +245,7 @@
                 <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0">
                   <span class="material-symbols-outlined text-[20px]">diversity_3</span>
                 </span>
-                <span class="font-label-sm text-[12.5px] font-bold text-primary leading-tight">Team of Latina Women</span>
+                <span class="font-label-sm text-[12.5px] font-bold text-primary leading-tight">Founder-Led Team</span>
               </div>
               <div class="scl-about-pill lg:flex-[1.35] flex items-center gap-2.5 bg-surface-container-low/90 border border-secondary/15 px-3 py-2.5 rounded-2xl">
                 <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0">
@@ -246,7 +263,7 @@
                 <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center shrink-0">
                   <span class="material-symbols-outlined text-[20px]">verified_user</span>
                 </span>
-                <span class="font-label-sm text-[12.5px] font-bold text-primary leading-tight">High Standards &amp; Trusted Service</span>
+                <span class="font-label-sm text-[12.5px] font-bold text-primary leading-tight">High Standards &amp; Customer Care</span>
               </div>
             </div>
           </div>

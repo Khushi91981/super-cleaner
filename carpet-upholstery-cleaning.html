@@ -131,11 +131,11 @@
     <!-- HERO / MAIN CARPET & UPHOLSTERY SHOWCASE -->
     <section class="w-full bg-gradient-to-b from-[#e6f3ff] via-[#eef7ff] to-[#e4f1fe] py-10 lg:py-14 relative overflow-hidden">
       <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-          <!-- Left Column: Intro, Coverage Pill & Photo -->
-          <div class="lg:col-span-6 flex flex-col gap-5" data-animate="fade-left">
-            <div class="flex flex-col gap-2.5">
+          <!-- Left Column: Intro, Coverage & Primary CTA -->
+          <div class="lg:col-span-6 flex flex-col gap-4" data-animate="fade-left">
+            <div class="flex flex-col gap-2">
               <span class="font-label-caps text-[12px] uppercase tracking-[0.16em] text-secondary font-extrabold">
                 Our Services
               </span>
@@ -143,22 +143,40 @@
                 Carpet &amp; <span class="text-secondary italic">Upholstery Cleaning</span>
               </h1>
               <div class="w-40 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1"></div>
-              <p class="font-body-md text-[15px] sm:text-[16px] text-on-surface-variant leading-relaxed mt-2">
-                Specialist hot-water extraction steam cleaning and sanitising for carpets, rugs, sofas and soft furnishings across London homes and commercial premises. Our trained team restores freshness, lifts deep-seated dirt and tackles stubborn stains while protecting delicate fibres.
+              <p class="font-body-md text-[15px] sm:text-[15.5px] text-on-surface-variant leading-relaxed mt-2">
+                Specialist hot-water extraction steam cleaning and sanitising for carpets, rugs, sofas and soft furnishings across London homes and commercial premises — restoring freshness, lifting deep-seated dirt and tackling stubborn stains while protecting delicate fibres.
               </p>
             </div>
 
             <!-- Coverage Pill -->
-            <div class="inline-flex items-center gap-2 bg-surface-container-lowest/90 border border-secondary/20 px-4 py-2.5 rounded-full shadow-xs w-fit">
-              <span class="material-symbols-outlined text-primary text-[20px]">location_on</span>
-              <span class="font-body-sm text-[14px] sm:text-[15px] text-primary font-bold">
-                Covering <span class="text-secondary italic">Fulham, Chelsea</span> and All Areas Across London
+            <div class="inline-flex items-center gap-2 bg-surface-container-lowest/90 border border-secondary/20 px-4 py-2 rounded-full shadow-xs w-fit">
+              <span class="material-symbols-outlined text-secondary text-[19px]">location_on</span>
+              <span class="font-body-sm text-[13.5px] text-primary font-bold">
+                Covering <span class="text-secondary italic">Fulham, Chelsea</span> &amp; All Areas Across London
               </span>
             </div>
 
-            <!-- Service Feature Image (Existing image preserved until updated photo is provided) -->
+            <!-- Primary CTA & Experience -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a
+                class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#18458a] to-secondary hover:from-[#12366e] hover:to-[#1f4d91] text-white px-7 py-3.5 rounded-full font-label-md text-[15px] font-bold shadow-md transition-all cursor-pointer"
+                data-open-showcase-modal
+                href="#contact"
+              >
+                <span>Get a Free Quote</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <div class="inline-flex items-center gap-2 text-primary">
+                <span class="material-symbols-outlined text-secondary text-[26px]">workspace_premium</span>
+                <span class="font-headline-md text-[18px] italic font-bold text-primary">20+ Years of Experience</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Service Photo & 4 Compact Trust Badges -->
+          <div class="lg:col-span-6 flex flex-col gap-4" data-animate="fade-right">
             <div class="relative rounded-2xl overflow-hidden bg-surface-container-lowest p-2.5 shadow-lg border border-secondary/15">
-              <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-surface-container">
+              <div class="relative rounded-xl overflow-hidden aspect-[16/10] bg-surface-container">
                 <img
                   alt="Super Cleaners London Carpet and Upholstery Steam Cleaning in London"
                   class="w-full h-full object-cover scl-img-zoom"
@@ -166,138 +184,31 @@
                 />
               </div>
             </div>
-          </div>
 
-          <!-- Right Column: Detailed Services Breakdown Card + CTA -->
-          <div class="lg:col-span-6 flex flex-col gap-5" data-animate="fade-right">
-            <div class="bg-surface-container-lowest rounded-3xl p-5 sm:p-6 lg:p-7 shadow-lg border border-secondary/15 flex flex-col gap-4">
-
-              <!-- 5 Core Carpet & Upholstery Services -->
-              <div class="flex flex-col divide-y divide-outline-variant/25">
-
-                <!-- 1. Carpet Steam Cleaning -->
-                <div class="flex items-start gap-4 py-3 first:pt-0 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">water_drop</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[17px] text-primary font-bold leading-snug">Carpet Steam Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Deep hot-water extraction to lift embedded dirt, dust mites and traffic lane marks from bedrooms, stairs, hallways and living rooms.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 2. Sofa & Upholstery Cleaning -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">weekend</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[17px] text-primary font-bold leading-snug">Sofa &amp; Upholstery Cleaning</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Gentle, thorough cleaning for fabric sofas, armchairs, dining chairs, footstools and cushions to revive colour and softness.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 3. Rug & Mattress Sanitising -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">bed</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[17px] text-primary font-bold leading-snug">Rug &amp; Mattress Sanitising</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Hygienic deep extraction for rugs and mattresses to remove allergens, dust and odours for a fresher, healthier home.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 4. Stain & Odour Treatment -->
-                <div class="flex items-start gap-4 py-3 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">auto_awesome</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[17px] text-primary font-bold leading-snug">Targeted Stain &amp; Odour Removal</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Specialist pre-treatment for tea, coffee, wine, food spills and everyday pet or household marks.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- 5. Commercial & Office Carpet Care -->
-                <div class="flex items-start gap-4 py-3 last:pb-0 group">
-                  <div class="w-11 h-11 rounded-xl bg-secondary-fixed/55 text-secondary flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-secondary group-hover:text-white group-hover:scale-105">
-                    <span class="material-symbols-outlined text-[24px]">apartment</span>
-                  </div>
-                  <div>
-                    <h2 class="font-headline-sm text-[17px] text-primary font-bold leading-snug">Commercial &amp; Office Carpet Care</h2>
-                    <p class="font-body-sm text-[13.5px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-0.5">
-                      Scheduled or one-off carpet and upholstery steam cleaning for offices, clinics, salons and business premises across London.
-                    </p>
-                  </div>
-                </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">groups</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Vetted &amp; Trained Team</span>
               </div>
-
-              <!-- Same-Day Add-On Highlight Banner -->
-              <div class="bg-[#e8f2ff] border border-secondary/20 rounded-2xl p-4 flex items-center gap-3.5">
-                <div class="w-11 h-11 rounded-xl bg-white text-secondary flex items-center justify-center shrink-0 shadow-xs">
-                  <span class="material-symbols-outlined text-[24px]">cleaning_services</span>
-                </div>
-                <div>
-                  <h3 class="font-headline-md text-[18px] sm:text-[19px] italic font-bold text-primary leading-tight">
-                    Same-Day Carpet Steam Cleaning
-                  </h3>
-                  <p class="font-body-sm text-[13.5px] italic text-primary/85 font-medium mt-0.5">
-                    Available as a standalone visit or alongside End-of-Tenancy &amp; Commercial Cleans.
-                  </p>
-                </div>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">calendar_month</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Flexible Booking</span>
               </div>
-
-              <!-- 4 Trust Badges Row -->
-              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
-                <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-low/80 border border-secondary/15 p-3 rounded-2xl">
-                  <span class="scl-about-pill-icon w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
-                    <span class="material-symbols-outlined text-[22px]">groups</span>
-                  </span>
-                  <span class="font-label-sm text-[12px] font-bold text-primary leading-tight">Vetted &amp; Trained Team</span>
-                </div>
-                <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-low/80 border border-secondary/15 p-3 rounded-2xl">
-                  <span class="scl-about-pill-icon w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
-                    <span class="material-symbols-outlined text-[22px]">calendar_month</span>
-                  </span>
-                  <span class="font-label-sm text-[12px] font-bold text-primary leading-tight">Flexible Booking</span>
-                </div>
-                <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-low/80 border border-secondary/15 p-3 rounded-2xl">
-                  <span class="scl-about-pill-icon w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
-                    <span class="material-symbols-outlined text-[22px]">verified_user</span>
-                  </span>
-                  <span class="font-label-sm text-[12px] font-bold text-primary leading-tight">High-Standard Results</span>
-                </div>
-                <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-low/80 border border-secondary/15 p-3 rounded-2xl">
-                  <span class="scl-about-pill-icon w-10 h-10 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
-                    <span class="material-symbols-outlined text-[22px]">mop</span>
-                  </span>
-                  <span class="font-label-sm text-[12px] font-bold text-primary leading-tight">Professional Equipment</span>
-                </div>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">verified_user</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">High-Standard Results</span>
               </div>
-            </div>
-
-            <!-- Bottom CTA & Experience Strip -->
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 px-1">
-              <a
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-[#18458a] to-secondary hover:from-[#12366e] hover:to-[#1f4d91] text-white px-8 py-3.5 rounded-full font-label-md text-[15px] font-bold shadow-md hover:-translate-y-0.5 transition-all cursor-pointer"
-                data-open-showcase-modal
-                href="#contact"
-              >
-                <span>Get a Free Quote</span>
-                <span aria-hidden="true">→</span>
-              </a>
-              <div class="inline-flex items-center gap-2.5 text-primary">
-                <span class="material-symbols-outlined text-secondary text-[28px]">workspace_premium</span>
-                <span class="font-headline-md text-[19px] sm:text-[20px] italic font-bold text-primary">20+ Years of Experience</span>
+              <div class="scl-about-pill flex flex-col items-center text-center gap-1.5 bg-surface-container-lowest border border-secondary/15 p-3 rounded-2xl shadow-xs">
+                <span class="scl-about-pill-icon w-9 h-9 rounded-xl bg-secondary-fixed/75 text-secondary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-[20px]">mop</span>
+                </span>
+                <span class="font-label-sm text-[11.5px] font-bold text-primary leading-tight">Professional Equipment</span>
               </div>
             </div>
           </div>
@@ -305,6 +216,142 @@
         </div>
       </div>
     </section>
+
+    <!-- CARPET & UPHOLSTERY SERVICES GRID (SYMMETRICAL 3x2) -->
+    <section class="w-full bg-surface py-12 lg:py-14 border-t border-outline-variant/25" id="services">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-7">
+        <div class="max-w-2xl" data-animate="fade-up">
+          <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">What We Clean</span>
+          <h2 class="font-headline-lg text-[28px] sm:text-[34px] text-primary font-bold tracking-tight mt-0.5">Specialist Steam Extraction Services</h2>
+          <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">water_drop</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Carpet Steam Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Deep hot-water extraction to lift embedded dirt, dust mites and traffic lane marks from bedrooms, stairs, hallways and living rooms.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">weekend</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Sofa &amp; Upholstery Cleaning</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Gentle, thorough cleaning for fabric sofas, armchairs, dining chairs, footstools and cushions to revive colour and softness.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">bed</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Rug &amp; Mattress Sanitising</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Hygienic deep extraction for rugs and mattresses to remove allergens, dust and odours for a fresher, healthier home.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">auto_awesome</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Targeted Stain &amp; Odour Removal</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Specialist pre-treatment for tea, coffee, wine, food spills and everyday pet or household marks.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-5 rounded-2xl border border-secondary/15 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary-fixed/65 text-secondary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">apartment</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Commercial &amp; Office Carpet Care</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Scheduled or one-off carpet and upholstery steam cleaning for offices, clinics, salons and business premises across London.</p>
+            </div>
+          </div>
+          <div class="bg-[#eef6ff] p-5 rounded-2xl border border-secondary/20 shadow-xs flex items-start gap-3.5">
+            <span class="w-10 h-10 rounded-xl bg-secondary text-white flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">cleaning_services</span></span>
+            <div>
+              <h3 class="font-headline-sm text-[16.5px] text-primary font-bold">Same-Day Combined Bookings</h3>
+              <p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mt-1">Available as a standalone visit or alongside End-of-Tenancy, Deep &amp; Commercial Cleans on the same day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED CARPET & UPHOLSTERY FAQs SECTION (SINGLE-OPEN ACCORDION) -->
+    <section class="w-full bg-surface-container-low py-12 lg:py-14 border-t border-outline-variant/25" id="carpet-faq">
+      <div class="max-w-[1320px] mx-auto px-margin-mobile lg:px-margin flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="font-label-caps text-[12px] uppercase tracking-widest text-secondary font-bold">Common Questions</span>
+            <h2 class="font-headline-lg text-[26px] sm:text-[32px] text-primary font-bold tracking-tight mt-0.5">Frequently Asked Questions</h2>
+            <div class="w-36 h-1.5 bg-gradient-to-r from-[#4b83cf] via-secondary to-[#1c447c] rounded-full mt-1.5"></div>
+          </div>
+          <a class="inline-flex items-center gap-1.5 text-secondary font-bold text-[14px] hover:text-primary transition-colors" href="faq.html">
+            <span>View All FAQs</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <details class="carpet-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden" open>
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>Can I combine carpet and upholstery cleaning with other cleaning services?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Absolutely! With advance booking, we can coordinate professional carpet steam cleaning and upholstery cleaning alongside end of tenancy, deep, move-in or other suitable services on the same day, subject to availability. This saves time and gives you the convenience of one trusted company.
+            </div>
+          </details>
+
+          <details class="carpet-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>How is carpet and upholstery cleaning priced?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Unlike regular and professional cleaning which are charged by the hour, carpet and upholstery cleaning is quoted separately according to the rooms, items, fabrics and condition. Contact us with your details or photos for a personalised quotation before work begins.
+            </div>
+          </details>
+
+          <details class="carpet-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>How should I prepare my property before the cleaning team arrives?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Please ensure access, electricity, running hot water and adequate lighting. During colder months, ensure suitable heating. Communicate special access arrangements, delicate fabrics or surfaces, and any additional requirements in advance.
+            </div>
+          </details>
+
+          <details class="carpet-faq-item group bg-surface-container-lowest rounded-2xl border border-secondary/15 shadow-xs overflow-hidden">
+            <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-headline-sm text-[16px] font-bold text-primary hover:text-secondary transition-colors">
+              <span>What happens if I am unhappy with my cleaning service?</span>
+              <span class="material-symbols-outlined text-secondary transition-transform duration-200 group-open:rotate-180 shrink-0">expand_more</span>
+            </summary>
+            <div class="px-5 pb-4 pt-1 text-[14px] text-on-surface-variant leading-relaxed border-t border-outline-variant/15">
+              Your satisfaction matters to us. Please let us know through your communication channel or contact management directly. We will look into your concerns and work with you to find a suitable solution, which may include a follow-up inspection or arranging improvements where appropriate. We value constructive feedback.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        const items = Array.from(document.querySelectorAll(".carpet-faq-item"));
+        items.forEach((item) => {
+          const summary = item.querySelector("summary");
+          if (!summary) return;
+          summary.addEventListener("click", () => {
+            if (!item.open) {
+              items.forEach((other) => {
+                if (other !== item && other.open) {
+                  const otherSummary = other.querySelector("summary");
+                  if (otherSummary) otherSummary.click();
+                  else other.open = false;
+                }
+              });
+            }
+          });
+        });
+      })();
+    </script>
 
     <!-- EXPLORE OTHER CLEANING SERVICES -->
     <section class="w-full bg-surface py-12 lg:py-16 border-t border-outline-variant/25">
